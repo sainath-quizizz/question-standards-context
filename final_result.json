@@ -1,0 +1,3734 @@
+[
+  {
+    "question": "How many vertices?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Find the total surface area of the prism.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the shape shown.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "The area of the base of this triangular prism can be found using which equation?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the lateral surface area of the triangular prism shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of the cube? </p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the shape shown. Use the top and bottom faces as bases.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>I have 8 sides and 8 vertices. Who am I?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How do you find the AREA of a RECTANGLE ?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 6 sides and 6 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of the rectangular prism? </p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What shape is the base for the prism shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the formula for the area of a triangle?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the figure shown.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of this prism?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 5 sides and 5 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What shape is the base of the shape shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of this prism?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Find the surface area of this figure.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Who am I?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does an Octagon have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does a Quadrilateral have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does a Hexagon have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many vertices do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "I am made of two_______.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 4 sides and 4 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "I am made of two _________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Sisi kubus berjumlah</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What polygon has 3 sides and 3 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Volume kubus dengan rusuk 5 cm adalah ...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "I am made of two ________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>volume sebuah kubus adalah 343 cm<sup>3</sup>. maka panjang rusuk kubus tersebut adalah ... cm</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Volume bangun tersebut adalah ... cm<sup>3</sup></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>rumus volume kubus yang benar adalah ...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Volume bangun di atas adalah ... kubus satuan</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Berikut ini ciri-ciri bangun kubus yaitu nomor :</p><p>(1) memiliki 6 sisi yang berbentuk persegi sama luas.</p><p>(2) memiliki 9 rusuk</p><p>(3) memiliki 6 titik sudut</p><p>(4) memiliki rusuk yang sama panjang.</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is a polygon?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "I am made up of two ________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Jika nomor 5 adalah alas kubus, maka tutup kubus ditunjukkan oleh nomor ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Jumlah rusuk kubus sebanyak ….</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Manakah yang dibawah ini termasuk bangun kubus?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Benda disamping merupakan bangun ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "– Memiliki enam buah sisi dengan ukuran dan bentuk yang sama persis.\n– Memiliki 12 buah rusuk yang sama.\n– Memiliki delapan buah sudut yang besarnya sama (90°)\nPernyataan tersebut termasuk sifat-sifat bangun ruang ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Rumus untuk mencari luas permukaan balok adalah ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p><span>Yang bukan merupakan jaring-jaring balok adalah gambar ....</span><br><br></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p><katex latex=\"5^{3\\ }=\\ ...\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Volume balok yang memiliki panjang 5 cm, lebar 4 cm, tinggi 3 cm adalah ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Luas permukaan kubus dengan panjang sisi 10 cm adalah .... cm²</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Andi mempunyai kardus berbentuk kubus yang mempunyai panjang sisi 40 cm. Volume kubus milik Andi adalah …. cm³",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Bangun kubus adalah bangun yang sisi-sisinya berbentuk...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Diketahui sebuah balok panjang sisinya 16 cm, lebarnya 8 cm, dan tingginya 12 cm. Luas permukaan balok tersebut adalah .... cm<sup>2</sup></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Sebuah Balok adalah bangun ruang yang dibentuk oleh bangun datar ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "– Memiliki empat buah sisi dengan bentuk persegi panjang\n– Memiliki dua buah sisi yang sama.\n– Memiliki empat buah rusuk yang sama.\nPernyataan tersebut termasuk sifat-sifat bangun ruang ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Rino mempunyai kotak pensil berbentuk kubus dengan panjang sisinya 20 cm. Lalu Doni juga punyak kotak pensil berbentuk kubus dengan panjang sisi 15 cm. Selisih volume kotak pensil mereka berdua adalah …. cm³</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Pilihan paling tepat untuk Rumus volume dan luas permukaan balok ialah ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Pak Dani kotak buah berbentuk balok dengan volume sebesar 1.500 dm³. Jika lebar dan tinggi kotak buah itu adalah 100 cm dan 125 cm, maka panjangnya adalah ….</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Volume is the amount of space an object takes up.",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the volume of this prism?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Find the Surface Area",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is surface area?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the surface area of this figure?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Find the Surface Area",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>A rectangular prism is 6 centimeters long, 15 centimeters wide, and 17 centimeters high. What is the surface area of the rectangular prism?</p><p> _____ square centimeters</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "When we compare quantities, we compare them as _____ over ______.",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which best describes the relationship represented in this table?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Write an equation for the proportional relationship in the table.",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality (in miles per hour) based on the table?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the rule for the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which table shows the equation y = x + 6",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>A suitcase weighs 10 pounds. Which equation would show the total weight of the suitcase (y) when the suitcase contains x amount of pounds of clothing?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Two students were trying to show an additive relationship. Which student correctly shows an additive relationship?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which table shows a multiplicative relationship?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which of the equations below match the graph?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which would fit the equation y = x + 15",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which situation can be represented by the equation y = 12x?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Does the table represent a proportional relationship? If so, what is the constant?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Write and <strong>equation </strong>for the scenario: </p><p><br/></p><p><em>Nahomy earns $15 each hour she tutors a student in spanish.</em></p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which list below shows the dependent quantities?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which statement describes the relationship between x and y in these two equations?</p><p><strong>Y = x - 2</strong></p><p><strong>Y = 2x </strong></p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "A math tutor charges $720 for 12 hours. Which table represents the relationship between the money charged and hours tutored?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Find the root(s) of the function.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the slope of the line.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "The following scatter plot shows Pam's training as she prepares to run a 6 mile race at the end of the month. Which of the following would be a reasonable approximation for the length of time it would take for her to run 6 miles?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Bob's Plumbing charges $15 per hour plus a service fee of $40 for coming out to your house. Which equation models this situation?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Does this relation represent a function?<br>(1,5), (1,6), (1,7), (1,8), (1,9)",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The school that Stefan goes to is selling tickets to a choral performance. On the first day of ticket sales the school sold 3 senior citizen tickets and 1 child ticket for a total of $38. The school took in $52 on the second day by selling 3 senior citizen tickets and 2 child tickets. Which system of equations can be used to determine s, the number of senior citizen tickets sold and c, the number of children tickets sold?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which system of inequalities matches the graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What inequality does the number line graph represent?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>The mode is the number ________________________.</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which equation best represents the relationship between x and y in the table shown?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What is the axis of symmetry for this graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Emilia needs at least $240 to buy new headphones. She has already saved $30. She earns $14 per car that she washes.</p><p>What is the least number of cars she can wash to buy the headphones?</p><p><br/></p><p><em>Write the inequality to the problem.</em></p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Write an equation that describes the linear function</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the slope of the line.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the root(s) of the function.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The following scatter plot shows Pam's training as she prepares to run a 6 mile race at the end of the month. Which of the following would be a reasonable approximation for the length of time it would take for her to run 6 miles?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Bob's Plumbing charges $15 per hour plus a service fee of $40 for coming out to your house. Which equation models this situation?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which equation best represents the relationship between x and y in the table shown?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which system of inequalities matches the graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Does this relation represent a function?<br>(1,5), (1,6), (1,7), (1,8), (1,9)",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The school that Stefan goes to is selling tickets to a choral performance. On the first day of ticket sales the school sold 3 senior citizen tickets and 1 child ticket for a total of $38. The school took in $52 on the second day by selling 3 senior citizen tickets and 2 child tickets. Which system of equations can be used to determine s, the number of senior citizen tickets sold and c, the number of children tickets sold?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which of the following quadratic functions has the WIDEST graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What inequality does the number line graph represent?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>The mode is the number ________________________.</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What is the axis of symmetry for this graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Emilia needs at least $240 to buy new headphones. She has already saved $30. She earns $14 per car that she washes.</p><p>What is the least number of cars she can wash to buy the headphones?</p><p><br/></p><p><em>Write the inequality to the problem.</em></p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Write an equation that describes the linear function</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Choose two words from those listed below to best describe the correlation between the two variables.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What type of correlation is shown?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Which of the following lines represents the line of best fit for the scatter plot?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Which sentence describes the relationship shown on this scatter plot?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Which of the following scatter plots show a non-linear correlation?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What is a line of best fit used for?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What type of correlation (association)?<br>The outside temperature and the amount of layers you wear.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What would be the weight of a person who is 72 inches tall?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "In a scatterplot, an outlier...",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>How long will Melissa wait if there are 6 people in front of her?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What is the trend for this scatter plot",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Choose the scatter plot that best represents this relationship: The number of pets someone owns and the size of their shoes",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "In a scatterplot, a cluster...",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Which of the following quadratic functions has the WIDEST graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The scatterplot shows the temp, in degrees, outside a house every hour for 10 hours. Estimate the temp after 13 hours based off the trendline.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Using the points (6,70) & (9,95), what is the line of best fit equation?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the slope for the trend line using points (2,2) and (4,3)",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Sammy is selling his comic book collection on the internet.  The scatterplot shows how many comic books he has left at the end of each day.  Using the trend line, after how many days should Sammy predict to have 10 comic books left?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Use the table to find the mean</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the Median of the data set",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the Missing Value that would make the mean of the data set 25",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "A data set can have more than one mode",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What is the mean?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Paulo got these grades in three tests: 72, 80 and 82. He had one more test to take. He wanted an average of 80 for the four tests. What mark must he get in the fourth test?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Ms. Rork's class had a range of test grades from 78 to 97. She forgot to add in a student who got an 80% on the test. How will this affect the range?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the range.<br>7, 1, 1, 7, 1, 4, 1",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What is the median?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "How many sides does a Quadrilateral have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "A data set consists of the numbers 2, 2, 5, 6 and 15.  Which statement is true for this data?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Find the mean, median, mode and range:&nbsp;<br>3, 5,  10, 9, 11, 8, 3</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The mode score on the 6th grade math test was 94! Which of these interpretations must be correct?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "How many sides does a Triangle have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a Pentagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does an Octagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is this shape?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "A shape with 8 sides is called a __________.",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "This is a pentagon. Pentagons have...",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a decagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a Hexagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a quadrilateral have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "A hexagon is a polygon with...",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the name of a 12-sided polygon",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the name of this polygon?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Which of these figures are considered polygons?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Name the polygon with seven sides.",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a decagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is a vertex?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<span>Identify the polygon.<br></span>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Points G, H, and I are plotted on the coordinate grid. How many units are between points H and I?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Points G, H, and I are plotted on the coordinate grid. How many units are between points G and H?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>What is the perimeter of the shape?</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>Find the distance between (-3, 4) and (-3, -8)</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the distance between points (-7, 8) and (2, 8)?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "In the coordinate plane, what is the distance between (-3, 5) and (-3, -8)?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Is this shape a parallelogram?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Which of the following lines represents the line of best fit for the scatter plot?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Choose two words from those listed below to best describe the correlation between the two variables.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>The rectangle shown has coordinates (3, 2), (-2, 2), (-2, -1), (3, -1)</p><p>What is the perimeter of the rectangle?</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>What is the perimeter of a rectangle with corners at A(2,2), B(2,-4), C(-5,-4), and D(-5,2).</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>Find the perimeter of the rectangle:</p><p>J(-3, 8)</p><p>K(-3, -1)</p><p>L(4,-1)</p><p>M(4, 8)</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Which sentence describes the relationship shown on this scatter plot?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "What type of correlation is shown?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Which of the following scatter plots show a non-linear correlation?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "What is a line of best fit used for?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "What type of correlation (association)?<br>The outside temperature and the amount of layers you wear.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "In a scatterplot, a cluster...",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "In a scatterplot, an outlier...",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>What is the trend for this scatter plot </p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>What would be the weight of a person who is 72 inches tall?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Choose the scatter plot that best represents this relationship: <span style=\"color: rgb(73, 144, 226);\">The number of pets someone owns and the size of their shoes</span></p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Find the slope for the trend line using points (2,2) and (4,3)",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>How long will Melissa wait if there are 6 people in front of her?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Using the points (6,70) & (9,95), what is the line of best fit equation?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>The scatterplot shows the temp, in degrees, outside a house every hour for 10 hours.</p><p>Estimate the temp after 13 hours based off the trendline.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Berapakah besar sudut pada gambar di atas? Apakah kamu setuju jika sudut itu disebut sudut lancip? Jelaskan jawabanmu ya nak!</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Diagram berikut menunjukkan keadaan ketenagakerjaan Indonesia pada Agustus 2015 sampai dengan Agustus 2019.</p><p>Manakah yang mungkin membuat rata-rata tingkat pengangguran terbuka pada tahun 2017 akan naik dibanding data semula?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sudut apakah yang terbentuk dari hasil pengukuran di atas? Mengapa kamu menyebutnya demikian nak?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Berapakah diskon yang ditawarkan Holand Bakery?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Beberapa toko pakaian sedang memberikan diskon (potongan harga).</p><p>Tabel di atas menunjukkan daftar harga normal (sebelum diskon) dan diskon pada beberapa toko. Semua toko tersebut menjual barang yang sama.</p><p>Ali ingin membeli sebuah celana dan sebuah baju di toko yang sama. Agar mendapat harga yang paling murah, di toko mana ia harus berbelanja?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Diketahui aturan dari tes masuk ke suatu SMP adalah jawaban benar diberi nilai 4, jawaban yang salah diberi nilai −2, dan tidak menjawab diberi nilai 0. Jumlah seluruh soal adalah 50.</p><p>Berilah tanda centang (√) pada setiap pernyataan yang benar berdasarkan informasi tersebut</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Sebuah kantor berlantai 20 mempunyai 3 lantai berada di bawah tanah. Seorang karyawan mula-mula berada di lantai 2 kantor itu. Karena ada suatu keperluan, ia turun 4 lantai, kemudian naik 6 lantai. Di lantai berapakah karyawan itu sekarang berada?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Fitri memerlukan 1 ⁄5 kilogram gula. Ia meletakkan sejumlah gula di timbangan dan ditunjukkan pada gambar berikut: </p><p>Berapa gram kah gula yang harus dikurangkan?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pak Dono ingin membuat rumah dengan sketsa seperti pada gambar di atas. Dia ingin membeli kayu untuk membuat kuda-kuda yang berbentuk segitiga sama kaki. Jika ukuran kuda-kudanya sesuai dengan gambar di atas, tentukan tinggi kuda-kuda tersebut.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. waktu dekomposisi pupuk sekali pakai lebih lama dari plastik, namun kurang dari kulit sintesis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai...</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Pilih pernyataan yang Benar pada setiap pernyataan berikut!",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pilihlah pernyataan yang benar !</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sammy is selling his comic book collection on the internet.  The scatterplot shows how many comic books he has left at the end of each day.  Using the trend line, after how many days should Sammy predict to have 10 comic books left?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Diagram berikut menunjukkan keadaan ketenagakerjaan Indonesia pada Agustus 2015 sampai dengan Agustus 2019.</p><p>Manakah yang mungkin membuat rata-rata tingkat pengangguran terbuka pada tahun 2017 akan naik dibanding data semula?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Beberapa toko pakaian sedang memberikan diskon (potongan harga).</p><p>Tabel di atas menunjukkan daftar harga normal (sebelum diskon) dan diskon pada beberapa toko. Semua toko tersebut menjual barang yang sama.</p><p>Ali ingin membeli sebuah celana dan sebuah baju di toko yang sama. Agar mendapat harga yang paling murah, di toko mana ia harus berbelanja?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Sudut apakah yang terbentuk dari hasil pengukuran di atas? Mengapa kamu menyebutnya demikian nak?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Berapakah besar sudut pada gambar di atas? Apakah kamu setuju jika sudut itu disebut sudut lancip? Jelaskan jawabanmu ya nak!</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Berapakah diskon yang ditawarkan Holand Bakery?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Kerusakan gigi, penyakit diabetes tipe 2, lemah jantung, hingga obesitas jadi sederet risiko jika terlalu banyak mengkonsumsi gula. Secara alami, gula kerap ditemukan di sebagian besar bahan makanan. Meski tampak sehat, tapi kadar gula pada makanan dan minuman sehari-hari masih sering mengkhawatirkan masyarakat luas yang belum paham akan kadar konsumsi gula yang aman. Untuk itu Permenkes menganjuran konsumsi Gula, Garam dan Lemak perhari Pada Pangan Olahan dan Pangan Siap Saji.</p><p><br/></p><p>Anjuran konsumsi gula /orang/hari adalah setara . . . .</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Panduan makan sehat tersebut mengharuskan adanya karbohidrat (seperti nasi, mie, kentang, ubi, singkong, roti, dsb), protein (baik protein nabati maupun protein hewani), sayur-sayuran, dan juga buah-buahan. Jadi, satu piring makan terdiri dari 50% asupan sayur-sayuran dan buah-buahan, sedangkan 50% lainnya merupakan karbohidrat dan protein.</p><p> </p><p>Tujuan dari penerapan konsep \"Isi Piringku\" ini adalah agar makanan yang dikonsumsi sehari-hari dapat bervariasi dan memiliki gizi yang seimbang sehingga mampu menjaga berat badan ideal seseorang.</p><p>Makanan yang termasuk karbohidrat adalah . . . .</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Pak Dono ingin membuat rumah dengan sketsa seperti pada gambar di atas. Dia ingin membeli kayu untuk membuat kuda-kuda yang berbentuk segitiga sama kaki. Jika ukuran kuda-kudanya sesuai dengan gambar di atas, tentukan tinggi kuda-kuda tersebut.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Pilih pernyataan yang Benar  pada setiap pernyataan berikut!</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Fitri memerlukan 1 ⁄5 kilogram gula. Ia meletakkan sejumlah gula di timbangan dan ditunjukkan pada gambar berikut: </p><p>Berapa gram kah gula yang harus dikurangkan?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. waktu dekomposisi pupuk sekali pakai lebih lama dari plastik, namun kurang dari kulit sintesis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai...</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Diketahui aturan dari tes masuk ke suatu SMP adalah jawaban benar diberi nilai 4, jawaban yang salah diberi nilai −2, dan tidak menjawab diberi nilai 0. Jumlah seluruh soal adalah 50.</p><p>Berilah tanda centang (√) pada setiap pernyataan yang benar berdasarkan informasi tersebut</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><strong>Cara akurat dan mudah untuk menghitung kebutuhan air untuk tubuh kita</strong></p><p>*kebutuhan jumlah air yang kita minum perhari nya bervariasi, berbeda setiap individu.</p><p>ini salah satu cara untuk menghitung kebutuhan air tubuh kita</p><p>Langkah 1: ukur berat badan anda dalam kg</p><p>Langkah 2: bagilah dengan angka 30</p><p>Langkah 3: tambahkan lebih banyak air untuk aktifiktas fisik (misal olah raga)</p><p>* jika berolahraga anda mungkin kehilangan banyak air melalui keringat. Untuk kebutuhan air minum untuk setelah olah raga adalah 0,35 liter (350ml) setiap berolah raga selama setengah jam. Jadi jika berolah raga selama satu jam setiap hari. Tambahkan 0,7 liter (700ml) air kedalam kebutuhan harian anda</p><p><strong>Permasalahan: </strong></p><p>Haikal ingin mengetahui kebutuhan kebutuhan air minum dalam satu hari, Hailakl kemudian mengukur berat badannya dan didapat hasil sebagai berikut,berat badan Haikal 57 kg. Pada suatu hari Haikal sedang bermain futsal bersama teman-temanya . Dia bermain futsal selama 60 menit. Agar kebutuhan air minum Haikal terpenuhi, banyak air minum yang sebaiknya di minum Haikal pada hari itu sebanyak…</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pilihlah pernyataan yang benar !</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>What is the circumference of a circle with a radius of 3 cm?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Does this picture show the diameter or radius of a circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Brian made a tasty burger. The diameter of the burger was 5 cm. What is the radius of the circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "The radius of the circle is 9 meters. What is the circle's circumference?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "What is the circumference of this circle? Round to the nearest tenth.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Kerusakan gigi, penyakit diabetes tipe 2, lemah jantung, hingga obesitas jadi sederet risiko jika terlalu banyak mengkonsumsi gula. Secara alami, gula kerap ditemukan di sebagian besar bahan makanan. Meski tampak sehat, tapi kadar gula pada makanan dan minuman sehari-hari masih sering mengkhawatirkan masyarakat luas yang belum paham akan kadar konsumsi gula yang aman. Untuk itu Permenkes menganjuran konsumsi Gula, Garam dan Lemak perhari Pada Pangan Olahan dan Pangan Siap Saji.</p><p><br/></p><p>Anjuran konsumsi gula /orang/hari adalah setara . . . .</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Panduan makan sehat tersebut mengharuskan adanya karbohidrat (seperti nasi, mie, kentang, ubi, singkong, roti, dsb), protein (baik protein nabati maupun protein hewani), sayur-sayuran, dan juga buah-buahan. Jadi, satu piring makan terdiri dari 50% asupan sayur-sayuran dan buah-buahan, sedangkan 50% lainnya merupakan karbohidrat dan protein.</p><p> </p><p>Tujuan dari penerapan konsep \"Isi Piringku\" ini adalah agar makanan yang dikonsumsi sehari-hari dapat bervariasi dan memiliki gizi yang seimbang sehingga mampu menjaga berat badan ideal seseorang.</p><p>Makanan yang termasuk karbohidrat adalah . . . .</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "If the <span style=\"color: #5de2a5;\">diameter</span> of a circle is 10 mm, the <span style=\"color: #4990e2;\">circumference</span> is approximately ___",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "find the area of the circle below.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the area of the circle",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "What is the circumference of a circle with a radius of 21 cm?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the area of the circle",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Does this picture show the <span style=\"color: #5de2a5;\">diameter</span> or <span style=\"color: #5de2a5;\">radius</span> of a circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the <span style=\"color: #5de2a5;\">circumference</span> of a circle with a <span style=\"color: #4990e2;\">radius of 13.5 mm</span>.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><span style=\"color: rgb(241, 77, 118); text-decoration-color: rgb(241, 77, 118)\">What is the circumference of a 12-inch pizza?</span></p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "A circle pool has a radius of 7.5 ft. Monica wants to know how many ft of a pool cover she needs to buy?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>The circumference of a circle is<katex latex=\"36\\pi\"></katex>&nbsp;units, what is the radius&nbsp;?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "A cruise ship has a large, circular window. It has a <span style=\"color: #f14d76;\">diameter</span> of 6 meters. What is the window's <span style=\"color: #4990e2;\">area</span>?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><strong>Cara akurat dan mudah untuk menghitung kebutuhan air untuk tubuh kita</strong></p><p>*kebutuhan jumlah air yang kita minum perhari nya bervariasi, berbeda setiap individu.</p><p>ini salah satu cara untuk menghitung kebutuhan air tubuh kita</p><p>Langkah 1: ukur berat badan anda dalam kg</p><p>Langkah 2: bagilah dengan angka 30</p><p>Langkah 3: tambahkan lebih banyak air untuk aktifiktas fisik (misal olah raga)</p><p>* jika berolahraga anda mungkin kehilangan banyak air melalui keringat. Untuk kebutuhan air minum untuk setelah olah raga adalah 0,35 liter (350ml) setiap berolah raga selama setengah jam. Jadi jika berolah raga selama satu jam setiap hari. Tambahkan 0,7 liter (700ml) air kedalam kebutuhan harian anda</p><p><strong>Permasalahan: </strong></p><p>Haikal ingin mengetahui kebutuhan kebutuhan air minum dalam satu hari, Hailakl kemudian mengukur berat badannya dan didapat hasil sebagai berikut,berat badan Haikal 57 kg. Pada suatu hari Haikal sedang bermain futsal bersama teman-temanya . Dia bermain futsal selama 60 menit. Agar kebutuhan air minum Haikal terpenuhi, banyak air minum yang sebaiknya di minum Haikal pada hari itu sebanyak…</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "How many vertices?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How do you find the AREA of a RECTANGLE ?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "The area of the base of this triangular prism can be found using which equation?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the shape shown. Use the top and bottom faces as bases.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Find the total surface area of the prism.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What shape is the base for the prism shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>I have 8 sides and 8 vertices. Who am I?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of the rectangular prism? </p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the lateral surface area of the triangular prism shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Find the surface area of this figure.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What shape is the base of the shape shown?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the formula for the area of a triangle?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the figure shown.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of this prism?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of the cube? </p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 5 sides and 5 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 6 sides and 6 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Find the total surface area of the shape shown.</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is the surface area of this prism?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "Who am I?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many vertices do I have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does a Quadrilateral have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 3 sides and 3 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "I am made up of two ________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does a Hexagon have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "How many sides does an Octagon have?",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Volume kubus dengan rusuk 5 cm adalah ...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "I am made of two_______.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What polygon has 4 sides and 4 vertices?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Volume bangun tersebut adalah ... cm<sup>3</sup></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>rumus volume kubus yang benar adalah ...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Sisi kubus berjumlah</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "I am made of two ________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "I am made of two _________.",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>What is a polygon?</p>",
+    "standardId": "CCSS.6.G.A.4"
+  },
+  {
+    "question": "<p>Volume bangun di atas adalah ... kubus satuan</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>volume sebuah kubus adalah 343 cm<sup>3</sup>. maka panjang rusuk kubus tersebut adalah ... cm</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Berikut ini ciri-ciri bangun kubus yaitu nomor :</p><p>(1) memiliki 6 sisi yang berbentuk persegi sama luas.</p><p>(2) memiliki 9 rusuk</p><p>(3) memiliki 6 titik sudut</p><p>(4) memiliki rusuk yang sama panjang.</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Manakah yang dibawah ini termasuk bangun kubus?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Jika nomor 5 adalah alas kubus, maka tutup kubus ditunjukkan oleh nomor ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Benda disamping merupakan bangun ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Rumus untuk mencari luas permukaan balok adalah ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Bangun kubus adalah bangun yang sisi-sisinya berbentuk...</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Luas permukaan kubus dengan panjang sisi 10 cm adalah .... cm²</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "– Memiliki enam buah sisi dengan ukuran dan bentuk yang sama persis.\n– Memiliki 12 buah rusuk yang sama.\n– Memiliki delapan buah sudut yang besarnya sama (90°)\nPernyataan tersebut termasuk sifat-sifat bangun ruang ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Jumlah rusuk kubus sebanyak ….</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p><span>Yang bukan merupakan jaring-jaring balok adalah gambar ....</span><br><br></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p><katex latex=\"5^{3\\ }=\\ ...\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Sebuah Balok adalah bangun ruang yang dibentuk oleh bangun datar ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Andi mempunyai kardus berbentuk kubus yang mempunyai panjang sisi 40 cm. Volume kubus milik Andi adalah …. cm³",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Diketahui sebuah balok panjang sisinya 16 cm, lebarnya 8 cm, dan tingginya 12 cm. Luas permukaan balok tersebut adalah .... cm<sup>2</sup></p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Pilihan paling tepat untuk Rumus volume dan luas permukaan balok ialah ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "– Memiliki empat buah sisi dengan bentuk persegi panjang\n– Memiliki dua buah sisi yang sama.\n– Memiliki empat buah rusuk yang sama.\nPernyataan tersebut termasuk sifat-sifat bangun ruang ....",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Volume balok yang memiliki panjang 5 cm, lebar 4 cm, tinggi 3 cm adalah ....</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Pak Dani kotak buah berbentuk balok dengan volume sebesar 1.500 dm³. Jika lebar dan tinggi kotak buah itu adalah 100 cm dan 125 cm, maka panjangnya adalah ….</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>Rino mempunyai kotak pensil berbentuk kubus dengan panjang sisinya 20 cm. Lalu Doni juga punyak kotak pensil berbentuk kubus dengan panjang sisi 15 cm. Selisih volume kotak pensil mereka berdua adalah …. cm³</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the volume of this prism?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>What is the volume of this prism?</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Find the Surface Area",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "Volume is the amount of space an object takes up.",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the surface area of this figure?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is surface area?",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which best describes the relationship represented in this table?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "When we compare quantities, we compare them as _____ over ______.",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Find the Surface Area",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "<p>A rectangular prism is 6 centimeters long, 15 centimeters wide, and 17 centimeters high. What is the surface area of the rectangular prism?</p><p> _____ square centimeters</p>",
+    "standardId": "CCSS.6.G.A.2"
+  },
+  {
+    "question": "What is the constant of proportionality?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Does the table represent a proportional relationship? If so, what is the constant?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Write an equation for the proportional relationship in the table.",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which table shows the equation y = x + 6",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "What is the constant of proportionality (in miles per hour) based on the table?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Two students were trying to show an additive relationship. Which student correctly shows an additive relationship?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which would fit the equation y = x + 15",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which table shows a multiplicative relationship?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Which list below shows the dependent quantities?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which situation can be represented by the equation y = 12x?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>A suitcase weighs 10 pounds. Which equation would show the total weight of the suitcase (y) when the suitcase contains x amount of pounds of clothing?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which statement describes the relationship between x and y in these two equations?</p><p><strong>Y = x - 2</strong></p><p><strong>Y = 2x </strong></p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Write and <strong>equation </strong>for the scenario: </p><p><br/></p><p><em>Nahomy earns $15 each hour she tutors a student in spanish.</em></p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which of the equations below match the graph?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "<p>Which equation represents the rule for the table?</p>",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Find the slope of the line.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the root(s) of the function.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "A math tutor charges $720 for 12 hours. Which table represents the relationship between the money charged and hours tutored?",
+    "standardId": "CCSS.6.EE.C.9"
+  },
+  {
+    "question": "Bob's Plumbing charges $15 per hour plus a service fee of $40 for coming out to your house. Which equation models this situation?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The following scatter plot shows Pam's training as she prepares to run a 6 mile race at the end of the month. Which of the following would be a reasonable approximation for the length of time it would take for her to run 6 miles?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The school that Stefan goes to is selling tickets to a choral performance. On the first day of ticket sales the school sold 3 senior citizen tickets and 1 child ticket for a total of $38. The school took in $52 on the second day by selling 3 senior citizen tickets and 2 child tickets. Which system of equations can be used to determine s, the number of senior citizen tickets sold and c, the number of children tickets sold?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which system of inequalities matches the graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Does this relation represent a function?<br>(1,5), (1,6), (1,7), (1,8), (1,9)",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which equation best represents the relationship between x and y in the table shown?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What is the axis of symmetry for this graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What inequality does the number line graph represent?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>The mode is the number ________________________.</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the slope of the line.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Emilia needs at least $240 to buy new headphones. She has already saved $30. She earns $14 per car that she washes.</p><p>What is the least number of cars she can wash to buy the headphones?</p><p><br/></p><p><em>Write the inequality to the problem.</em></p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Write an equation that describes the linear function</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Find the root(s) of the function.",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which system of inequalities matches the graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The following scatter plot shows Pam's training as she prepares to run a 6 mile race at the end of the month. Which of the following would be a reasonable approximation for the length of time it would take for her to run 6 miles?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which equation best represents the relationship between x and y in the table shown?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Bob's Plumbing charges $15 per hour plus a service fee of $40 for coming out to your house. Which equation models this situation?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Does this relation represent a function?<br>(1,5), (1,6), (1,7), (1,8), (1,9)",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What inequality does the number line graph represent?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The school that Stefan goes to is selling tickets to a choral performance. On the first day of ticket sales the school sold 3 senior citizen tickets and 1 child ticket for a total of $38. The school took in $52 on the second day by selling 3 senior citizen tickets and 2 child tickets. Which system of equations can be used to determine s, the number of senior citizen tickets sold and c, the number of children tickets sold?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which of the following quadratic functions has the WIDEST graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>The mode is the number ________________________.</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "What is the axis of symmetry for this graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Write an equation that describes the linear function</p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "<p>Emilia needs at least $240 to buy new headphones. She has already saved $30. She earns $14 per car that she washes.</p><p>What is the least number of cars she can wash to buy the headphones?</p><p><br/></p><p><em>Write the inequality to the problem.</em></p>",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Which sentence describes the relationship shown on this scatter plot?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What type of correlation is shown?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Choose two words from those listed below to best describe the correlation between the two variables.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Which of the following lines represents the line of best fit for the scatter plot?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Which of the following scatter plots show a non-linear correlation?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "In a scatterplot, a cluster...",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What is a line of best fit used for?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "In a scatterplot, an outlier...",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What type of correlation (association)?<br>The outside temperature and the amount of layers you wear.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "What is the trend for this scatter plot",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What would be the weight of a person who is 72 inches tall?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.3",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "Choose the scatter plot that best represents this relationship: The number of pets someone owns and the size of their shoes",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The scatterplot shows the temp, in degrees, outside a house every hour for 10 hours. Estimate the temp after 13 hours based off the trendline.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Using the points (6,70) & (9,95), what is the line of best fit equation?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Which of the following quadratic functions has the WIDEST graph?",
+    "standardId": "CCSS.6.SP.A.3"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the slope for the trend line using points (2,2) and (4,3)",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the Median of the data set",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the Missing Value that would make the mean of the data set 25",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What is the mean?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Use the table to find the mean</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Sammy is selling his comic book collection on the internet.  The scatterplot shows how many comic books he has left at the end of each day.  Using the trend line, after how many days should Sammy predict to have 10 comic books left?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>How long will Melissa wait if there are 6 people in front of her?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Paulo got these grades in three tests: 72, 80 and 82. He had one more test to take. He wanted an average of 80 for the four tests. What mark must he get in the fourth test?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Ms. Rork's class had a range of test grades from 78 to 97. She forgot to add in a student who got an 80% on the test. How will this affect the range?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>What is the median?</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "A data set can have more than one mode",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "The mode score on the 6th grade math test was 94! Which of these interpretations must be correct?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "Find the range.<br>7, 1, 1, 7, 1, 4, 1",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "<p>Find the mean, median, mode and range:&nbsp;<br>3, 5,  10, 9, 11, 8, 3</p>",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "A data set consists of the numbers 2, 2, 5, 6 and 15.  Which statement is true for this data?",
+    "standardId": "CCSS.6.SP.B.5"
+  },
+  {
+    "question": "How many sides does a Triangle have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a Quadrilateral have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "This is a pentagon. Pentagons have...",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a decagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does an Octagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "A shape with 8 sides is called a __________.",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a Hexagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is this shape?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the name of this polygon?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the name of a 12-sided polygon",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Name the polygon with seven sides.",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a Pentagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Which of these figures are considered polygons?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "A hexagon is a polygon with...",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a decagon have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is a vertex?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "How many sides does a quadrilateral have?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Is this shape a parallelogram?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<span>Identify the polygon.<br></span>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Points G, H, and I are plotted on the coordinate grid. How many units are between points G and H?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "Points G, H, and I are plotted on the coordinate grid. How many units are between points H and I?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>What is the perimeter of the shape?</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "What is the distance between points (-7, 8) and (2, 8)?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>The rectangle shown has coordinates (3, 2), (-2, 2), (-2, -1), (3, -1)</p><p>What is the perimeter of the rectangle?</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>Find the distance between (-3, 4) and (-3, -8)</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>Choose two words from those listed below to best describe the correlation between the two variables.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Which of the following lines represents the line of best fit for the scatter plot?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Which sentence describes the relationship shown on this scatter plot?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "In the coordinate plane, what is the distance between (-3, 5) and (-3, -8)?",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>Find the perimeter of the rectangle:</p><p>J(-3, 8)</p><p>K(-3, -1)</p><p>L(4,-1)</p><p>M(4, 8)</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>What is the perimeter of a rectangle with corners at A(2,2), B(2,-4), C(-5,-4), and D(-5,2).</p>",
+    "standardId": "CCSS.6.G.A.3"
+  },
+  {
+    "question": "<p>What type of correlation is shown?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Which of the following scatter plots show a non-linear correlation?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "In a scatterplot, an outlier...",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "What is a line of best fit used for?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "What type of correlation (association)?<br>The outside temperature and the amount of layers you wear.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>What would be the weight of a person who is 72 inches tall?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>What is the trend for this scatter plot </p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>How long will Melissa wait if there are 6 people in front of her?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Choose the scatter plot that best represents this relationship: <span style=\"color: rgb(73, 144, 226);\">The number of pets someone owns and the size of their shoes</span></p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Using the points (6,70) & (9,95), what is the line of best fit equation?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>The scatterplot shows the temp, in degrees, outside a house every hour for 10 hours.</p><p>Estimate the temp after 13 hours based off the trendline.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Find the slope for the trend line using points (2,2) and (4,3)",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Berapakah besar sudut pada gambar di atas? Apakah kamu setuju jika sudut itu disebut sudut lancip? Jelaskan jawabanmu ya nak!</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "In a scatterplot, a cluster...",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sudut apakah yang terbentuk dari hasil pengukuran di atas? Mengapa kamu menyebutnya demikian nak?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Diagram berikut menunjukkan keadaan ketenagakerjaan Indonesia pada Agustus 2015 sampai dengan Agustus 2019.</p><p>Manakah yang mungkin membuat rata-rata tingkat pengangguran terbuka pada tahun 2017 akan naik dibanding data semula?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Berapakah diskon yang ditawarkan Holand Bakery?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Sebuah kantor berlantai 20 mempunyai 3 lantai berada di bawah tanah. Seorang karyawan mula-mula berada di lantai 2 kantor itu. Karena ada suatu keperluan, ia turun 4 lantai, kemudian naik 6 lantai. Di lantai berapakah karyawan itu sekarang berada?",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sammy is selling his comic book collection on the internet.  The scatterplot shows how many comic books he has left at the end of each day.  Using the trend line, after how many days should Sammy predict to have 10 comic books left?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Diketahui aturan dari tes masuk ke suatu SMP adalah jawaban benar diberi nilai 4, jawaban yang salah diberi nilai −2, dan tidak menjawab diberi nilai 0. Jumlah seluruh soal adalah 50.</p><p>Berilah tanda centang (√) pada setiap pernyataan yang benar berdasarkan informasi tersebut</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Beberapa toko pakaian sedang memberikan diskon (potongan harga).</p><p>Tabel di atas menunjukkan daftar harga normal (sebelum diskon) dan diskon pada beberapa toko. Semua toko tersebut menjual barang yang sama.</p><p>Ali ingin membeli sebuah celana dan sebuah baju di toko yang sama. Agar mendapat harga yang paling murah, di toko mana ia harus berbelanja?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pak Dono ingin membuat rumah dengan sketsa seperti pada gambar di atas. Dia ingin membeli kayu untuk membuat kuda-kuda yang berbentuk segitiga sama kaki. Jika ukuran kuda-kudanya sesuai dengan gambar di atas, tentukan tinggi kuda-kuda tersebut.</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. waktu dekomposisi pupuk sekali pakai lebih lama dari plastik, namun kurang dari kulit sintesis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai...</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Pilih pernyataan yang Benar pada setiap pernyataan berikut!",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Fitri memerlukan 1 ⁄5 kilogram gula. Ia meletakkan sejumlah gula di timbangan dan ditunjukkan pada gambar berikut: </p><p>Berapa gram kah gula yang harus dikurangkan?</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pilihlah pernyataan yang benar !</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Sudut apakah yang terbentuk dari hasil pengukuran di atas? Mengapa kamu menyebutnya demikian nak?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Berapakah besar sudut pada gambar di atas? Apakah kamu setuju jika sudut itu disebut sudut lancip? Jelaskan jawabanmu ya nak!</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Diagram berikut menunjukkan keadaan ketenagakerjaan Indonesia pada Agustus 2015 sampai dengan Agustus 2019.</p><p>Manakah yang mungkin membuat rata-rata tingkat pengangguran terbuka pada tahun 2017 akan naik dibanding data semula?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Beberapa toko pakaian sedang memberikan diskon (potongan harga).</p><p>Tabel di atas menunjukkan daftar harga normal (sebelum diskon) dan diskon pada beberapa toko. Semua toko tersebut menjual barang yang sama.</p><p>Ali ingin membeli sebuah celana dan sebuah baju di toko yang sama. Agar mendapat harga yang paling murah, di toko mana ia harus berbelanja?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Berapakah diskon yang ditawarkan Holand Bakery?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Diketahui aturan dari tes masuk ke suatu SMP adalah jawaban benar diberi nilai 4, jawaban yang salah diberi nilai −2, dan tidak menjawab diberi nilai 0. Jumlah seluruh soal adalah 50.</p><p>Berilah tanda centang (√) pada setiap pernyataan yang benar berdasarkan informasi tersebut</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Kerusakan gigi, penyakit diabetes tipe 2, lemah jantung, hingga obesitas jadi sederet risiko jika terlalu banyak mengkonsumsi gula. Secara alami, gula kerap ditemukan di sebagian besar bahan makanan. Meski tampak sehat, tapi kadar gula pada makanan dan minuman sehari-hari masih sering mengkhawatirkan masyarakat luas yang belum paham akan kadar konsumsi gula yang aman. Untuk itu Permenkes menganjuran konsumsi Gula, Garam dan Lemak perhari Pada Pangan Olahan dan Pangan Siap Saji.</p><p><br/></p><p>Anjuran konsumsi gula /orang/hari adalah setara . . . .</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Panduan makan sehat tersebut mengharuskan adanya karbohidrat (seperti nasi, mie, kentang, ubi, singkong, roti, dsb), protein (baik protein nabati maupun protein hewani), sayur-sayuran, dan juga buah-buahan. Jadi, satu piring makan terdiri dari 50% asupan sayur-sayuran dan buah-buahan, sedangkan 50% lainnya merupakan karbohidrat dan protein.</p><p> </p><p>Tujuan dari penerapan konsep \"Isi Piringku\" ini adalah agar makanan yang dikonsumsi sehari-hari dapat bervariasi dan memiliki gizi yang seimbang sehingga mampu menjaga berat badan ideal seseorang.</p><p>Makanan yang termasuk karbohidrat adalah . . . .</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "Pak Dono ingin membuat rumah dengan sketsa seperti pada gambar di atas. Dia ingin membeli kayu untuk membuat kuda-kuda yang berbentuk segitiga sama kaki. Jika ukuran kuda-kudanya sesuai dengan gambar di atas, tentukan tinggi kuda-kuda tersebut.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Pilih pernyataan yang Benar  pada setiap pernyataan berikut!</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Fitri memerlukan 1 ⁄5 kilogram gula. Ia meletakkan sejumlah gula di timbangan dan ditunjukkan pada gambar berikut: </p><p>Berapa gram kah gula yang harus dikurangkan?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. waktu dekomposisi pupuk sekali pakai lebih lama dari plastik, namun kurang dari kulit sintesis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai...</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><strong>Cara akurat dan mudah untuk menghitung kebutuhan air untuk tubuh kita</strong></p><p>*kebutuhan jumlah air yang kita minum perhari nya bervariasi, berbeda setiap individu.</p><p>ini salah satu cara untuk menghitung kebutuhan air tubuh kita</p><p>Langkah 1: ukur berat badan anda dalam kg</p><p>Langkah 2: bagilah dengan angka 30</p><p>Langkah 3: tambahkan lebih banyak air untuk aktifiktas fisik (misal olah raga)</p><p>* jika berolahraga anda mungkin kehilangan banyak air melalui keringat. Untuk kebutuhan air minum untuk setelah olah raga adalah 0,35 liter (350ml) setiap berolah raga selama setengah jam. Jadi jika berolah raga selama satu jam setiap hari. Tambahkan 0,7 liter (700ml) air kedalam kebutuhan harian anda</p><p><strong>Permasalahan: </strong></p><p>Haikal ingin mengetahui kebutuhan kebutuhan air minum dalam satu hari, Hailakl kemudian mengukur berat badannya dan didapat hasil sebagai berikut,berat badan Haikal 57 kg. Pada suatu hari Haikal sedang bermain futsal bersama teman-temanya . Dia bermain futsal selama 60 menit. Agar kebutuhan air minum Haikal terpenuhi, banyak air minum yang sebaiknya di minum Haikal pada hari itu sebanyak…</p>",
+    "standardId": "CCSS.6.NS.C.5"
+  },
+  {
+    "question": "<p>Pilihlah pernyataan yang benar !</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Does this picture show the diameter or radius of a circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "The radius of the circle is 9 meters. What is the circle's circumference?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Does this picture show the <span style=\"color: #5de2a5;\">diameter</span> or <span style=\"color: #5de2a5;\">radius</span> of a circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>What is the circumference of a circle with a radius of 3 cm?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the area of the circle",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Kerusakan gigi, penyakit diabetes tipe 2, lemah jantung, hingga obesitas jadi sederet risiko jika terlalu banyak mengkonsumsi gula. Secara alami, gula kerap ditemukan di sebagian besar bahan makanan. Meski tampak sehat, tapi kadar gula pada makanan dan minuman sehari-hari masih sering mengkhawatirkan masyarakat luas yang belum paham akan kadar konsumsi gula yang aman. Untuk itu Permenkes menganjuran konsumsi Gula, Garam dan Lemak perhari Pada Pangan Olahan dan Pangan Siap Saji.</p><p><br/></p><p>Anjuran konsumsi gula /orang/hari adalah setara . . . .</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "What is the circumference of this circle? Round to the nearest tenth.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Brian made a tasty burger. The diameter of the burger was 5 cm. What is the radius of the circle?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the area of the circle",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "find the area of the circle below.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "If the <span style=\"color: #5de2a5;\">diameter</span> of a circle is 10 mm, the <span style=\"color: #4990e2;\">circumference</span> is approximately ___",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "What is the circumference of a circle with a radius of 21 cm?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>The circumference of a circle is<katex latex=\"36\\pi\"></katex>&nbsp;units, what is the radius&nbsp;?</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "Find the <span style=\"color: #5de2a5;\">circumference</span> of a circle with a <span style=\"color: #4990e2;\">radius of 13.5 mm</span>.",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p>Panduan makan sehat tersebut mengharuskan adanya karbohidrat (seperti nasi, mie, kentang, ubi, singkong, roti, dsb), protein (baik protein nabati maupun protein hewani), sayur-sayuran, dan juga buah-buahan. Jadi, satu piring makan terdiri dari 50% asupan sayur-sayuran dan buah-buahan, sedangkan 50% lainnya merupakan karbohidrat dan protein.</p><p> </p><p>Tujuan dari penerapan konsep \"Isi Piringku\" ini adalah agar makanan yang dikonsumsi sehari-hari dapat bervariasi dan memiliki gizi yang seimbang sehingga mampu menjaga berat badan ideal seseorang.</p><p>Makanan yang termasuk karbohidrat adalah . . . .</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><span style=\"color: rgb(241, 77, 118); text-decoration-color: rgb(241, 77, 118)\">What is the circumference of a 12-inch pizza?</span></p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "A circle pool has a radius of 7.5 ft. Monica wants to know how many ft of a pool cover she needs to buy?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "A cruise ship has a large, circular window. It has a <span style=\"color: #f14d76;\">diameter</span> of 6 meters. What is the window's <span style=\"color: #4990e2;\">area</span>?",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "<p><strong>Cara akurat dan mudah untuk menghitung kebutuhan air untuk tubuh kita</strong></p><p>*kebutuhan jumlah air yang kita minum perhari nya bervariasi, berbeda setiap individu.</p><p>ini salah satu cara untuk menghitung kebutuhan air tubuh kita</p><p>Langkah 1: ukur berat badan anda dalam kg</p><p>Langkah 2: bagilah dengan angka 30</p><p>Langkah 3: tambahkan lebih banyak air untuk aktifiktas fisik (misal olah raga)</p><p>* jika berolahraga anda mungkin kehilangan banyak air melalui keringat. Untuk kebutuhan air minum untuk setelah olah raga adalah 0,35 liter (350ml) setiap berolah raga selama setengah jam. Jadi jika berolah raga selama satu jam setiap hari. Tambahkan 0,7 liter (700ml) air kedalam kebutuhan harian anda</p><p><strong>Permasalahan: </strong></p><p>Haikal ingin mengetahui kebutuhan kebutuhan air minum dalam satu hari, Hailakl kemudian mengukur berat badannya dan didapat hasil sebagai berikut,berat badan Haikal 57 kg. Pada suatu hari Haikal sedang bermain futsal bersama teman-temanya . Dia bermain futsal selama 60 menit. Agar kebutuhan air minum Haikal terpenuhi, banyak air minum yang sebaiknya di minum Haikal pada hari itu sebanyak…</p>",
+    "standardId": "CCSS.6.G.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "5 hundreds __?__ 5,000",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "2,893 ____ 2,983",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "47,926 ____ 62,923",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "The table shows the quantities of colored candies made at Candi's Candy Shop last week. Which list shows these candies in order from least to greatest?",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Sam says that 32,908,974 is greater than 32,918,904.  Is Sam correct?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "298,942 ____ 289,942",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Which sentence is true?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Which number belongs in the empty box?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Which South American Country had the smallest population for 2014?",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "362,286___360,055",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "100+20+3____100+20+2",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "The size of South Carolina is 268,581 square miles. Virginia is 86,939 square miles. Which state has a smaller area?",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>The prices of four vehicles are listed.</p><ul><li>Blue: $12,948</li><li>Red: $12,980</li><li>Silver: $12,984</li><li>White: $12,009</li></ul><p>If the prices are listed in order from greatest to least, which vehicle would come second in the list?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "631,328 ____ 640,009",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>The prices of four different houses are listed below.</p><p><br/></p><ul><li>House A:  $458,082</li><li>House B:  $458,029</li><li>House C:  $458,991</li><li>House D:  $458,819</li></ul><p><br/></p><p>If the prices are listed in order from least to greatest, which house would come first?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>The lengths of four roads in feet are listed.</p><ul><li>Main Street: 5,928 feet</li><li>Elm Avenue: 5,911 feet</li><li>South Street: 5,958 feet</li><li>Panther Drive: 5,975 feet</li></ul><p>If the lengths are listed in order from shortest to longest, which length would come third?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Compare: 4,876,471 is ___ 4,876,471",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "What symbol completes the following equation?<br>121,020 ____ 112,020",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Four students each wrote a list of numbers, as shown below.</p><p><br/></p><p>Jennifer: 54,823__54,803__54,743__54,734</p><p><br/></p><p>Holly: 613,005__631,903__633,098__615,035</p><p><br/></p><p>Shannon: 47,092__47,009__46,732__46,702</p><p><br/></p><p>Laney: 509,914__509,934__509,944__510,000</p><p><br/></p><p>Which student wrote a list of numbers in order from least to greatest?</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Koordinat titik D adalah ....</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Koordinat titik F adalah ....</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p> Diketahui titik A(5,0), B(1,3), C(3,0). Jika ketiga titik tersebut dihubungkan akan membentuk  </p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Gambar grafik titik A(-2, 3) pada koordinat kartesius adalah...</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Titik G pada Gambar Diatas mempunyai Koordinat",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Letak koordinat titik A adalah . . . .",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Diketahui titik <em>A</em>(3,1), <em>B</em>(3, 5), <em>C</em>(-2, 5). Jika ketiga titik tersebut dihubungkan akan membentuk ...</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>12.KLMN adalah sebuah bangun datar trapesium sama kaki. Titik K terletak pada koordinat (-3,4), titik L (1,4), titik</p><p>M(4,1). Titik N terletak pada koordinat ….</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Enter the missing number.</p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Udin menggambar bangun datar jajargenjang ABCD pada bidang koordinat. Jika koordinat titik A (-4,-2), B (-2,1), C (4,1), maka koordinat titik D adalah ....</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Diketahui dalam koordinat kartesius terdapat titik P,Q,R. Titik P ( 4,6 ) dan<br />dan titik Q ( 7, 1 ) . Jika titik  P, Q dan R  dihubungkan  akan membentuk<br />segitiga siku siku, maka koordinat titik R adalah..........",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Select the rule for the table.",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Diketahui dalam koordinat Kartesius terdapat titik P, Q, dan R. Titik <em>P</em>(4, 6) dan titik <em>Q</em>(7, 1). Jika titik P, Q, dan R dihubungkan akan membentuk segitiga siku-siku, maka koordinat titik R adalah ...</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p>Diketahui titik K(1, -4), L(6, -4), M(6, 1), dan N(1, 1). Nama bangun KLMN yang tepat adalah ....</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Which gives the correct output for 8 and 10?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>15.Diketahui titik A(4, 3), B(6, 1), C(4, -4), dan D(2, 1) adalah koordinat titik sudut suatu bangun. Bangun datar ABCD tersebut berbentuk ….</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "Which two numbers complete the table?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "Which gives the correct output for 12 and 15?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p><span style=\"color: rgb(93, 226, 165);\">GAMBARKAN DI KERTAS STRIMIN !</span></p><p><br/></p><p><em style=\"color: rgb(93, 226, 165);\">Persegi panjang PQRS</em> memiliki koordinat titik P(-2, 1), Q(4, 1), dan R(4, 5).</p><p><br/></p><p>Koordinat titik S adalah....</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "<p><span style=\"color: rgb(93, 226, 165);\">GAMBARKAN DI KERTAS STRIMIN !</span></p><p><br/></p><p>Jika titik P, Q, R, dan S dihubungkan, akan membentuk</p><p>bangun <em style=\"color: rgb(241, 77, 118);\"><u>trapesium sama kaki</u></em>. Koordinat titik S yang tepat adalah . . . .</p>",
+    "standardId": "CCSS.6.NS.C.6"
+  },
+  {
+    "question": "What is the rule for this in and out table?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>What is the rule for this table?</p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "What are the missing numbers in the table?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Solve for the highlighted box.</p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Factor: <katex latex=\"3x^2y-12xy^3\"></katex></p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "Which gives the correct output for 6 and 8?",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Do GCF first then factor the polynomial:&nbsp;<katex latex=\"2a^2+10a+8\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "Factor<br>x<sup>2 </sup>+ 3x + 2",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "Factor: (GCF)<br>10x + 15",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Factor: <katex latex=\"x^2-9x+20\"></katex></p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Do GCF first then factor the polynomial:&nbsp;<katex latex=\"4b^2-24b+20\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Factor Completely<br><katex latex=\"m^2+11m+10\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Factor Completely<br><katex latex=\"x^2-4x+3\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Factor: <katex latex=\"x^2-15x+50\"></katex></p>",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "<p>Ms. Harter's class collects 504 cans in their fall food drive. To transport it to a local food bank, the students will pack it in boxes that hold 8 cans. How many boxes will they need?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>CostCo sells boxes of granola bars that have 64 bars in each box. If  there are 73 boxes on the shelf at the store, then how many granola bars are there?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Alana and Kaleigha are making bracelets to sell at a craft fair. She has 162 beads and needs 8 beads per bracelet. How many bracelets can she make?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Last year the city of Tyler, Texas had a population of 100,223 people.  This year there are 97,483 people who live in Tyler.   How many more people lived in Tyler, Texas last year than this year? </p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Jana bought 1 hat and 2 skirts. The hat cost $28.53, and the skirts cost $15.88 each. What was the total cost in dollars and cents of the items Jana bought? </p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "Factor<br>x<sup>2 </sup>+ 12x + 35",
+    "standardId": "CCSS.6.EE.A.4"
+  },
+  {
+    "question": "Boots loves cake. She bought 84 cakes that are each $4.20",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>How many Cookies does Boots have. Boots number of cookies is equivalent to 108➗X.             X is equivalent to 36➗ 9 </p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has 56 Cookies. Boots ate 16 already. Now she wants to divide the remaining cookies between 5 friends. How much will each friend get?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots made 14.72 dollars each day for 5 weeks. How much money did she make?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots bought two jackets. The first one was $18.54 and the second one was $23.85 more than the first jacket. What is the total price of both jackets?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has 329 gold in prodigy. Boots beat a monster and got 42 more gold than last time. Then boots spent 100 on a dog. How much does she have now.</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has 56 Pizzas that have 8 slices each. How many slices does Boots have.</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has 23 books that have 325 pages each. How many pages are there in total?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has 9,860 cookies left. If she had 30,000 before she ate how much cookies did she eat?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has ¾ of a cookie what is an equivalent fraction to 3/4?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots has petted 9 adult dogs. Each dog had 9 babies. Then all of those babies had 9 babies. How many babies are in total for Boots to pet.</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots went to a hotel for a week that cost $4,900.00. If every day cost the same amount how much would she pay each day.</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Boots had 10 pizzas with 8 slices each and 7 pies with 9 slices each. How many slices are there in total.</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "Simplify the expression. <br>x<sup>4</sup> (x<sup>12</sup>)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Boots bought 83 chocolate chip cookies with 54 chocolate chips on each. How many chocolate chips are there?</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "<p>Simplify the expression. </p><p>(6x<sup>2</sup>)(-3x<sup>5</sup>)</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Boots read a book that has 345 pages and on each page there is 86 words. How many words are there in total? \"Too Much\"</p>",
+    "standardId": "CCSS.6.NS.B.2"
+  },
+  {
+    "question": "Simplify (c<sup>5</sup>)(c<sup>3</sup>)(c<sup>3</sup>)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Simplify (2m⁴)(5m²)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Which is equivalent to 4 x 4 x 4 x 4 x 4",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "The product rule states that when multiplying powers with the same base __________________ the exponents.",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p> (2a<sup>2</sup>b<sup>4</sup>z)(6a<sup>3</sup>b<sup>2</sup>z<sup>5</sup>)</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "According to exponent rules, when we divide two powers with the same base we _______ the exponents. Example: h^8 / h^3",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{3k^5}{9k^4}\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{20x^7}{10x^5}\"></katex>&nbsp;<br><br></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{x^{18}y^{15}}{x^6y^3}\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{6^{26}}{6^4}\"></katex>&nbsp;<br><br></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{a^5b^{10}}{a^3b^3}\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "According to exponent rules, when we <span style=\"color: #4990e2;\">raise a power</span><span style=\"color: #4990e2;\">&nbsp;to a power</span>&nbsp;we _______ the exponents.",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p>(2x<sup>3</sup>y)<sup>6</sup></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify <katex latex=\"\\frac{10x^4}{15x^2}\"></katex>&nbsp;.</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>(2ab)<sup>3</sup></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p> (-2r<sup>3</sup>p<sup>2</sup>m)<sup>3</sup>﻿</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p>(x<sup>5</sup>)<sup>4</sup></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Anything raised to a power of zero is always:",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "(5<sup>3</sup>x<sup>2</sup>y<sup>4</sup>)<sup>0</sup>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Match the following:</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Match the following properties to an example of each.",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>Simplify the expression:</p><p>12n · 6</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>What property is this?<br><span style=\"color: #5de2a5;\">(a+</span><span style=\"color: #5de2a5;\">13)+4 = a+(13+4)</span></p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Match the following properties to an example of each.",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "17 x 33 = 33 x 17",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "(9 x 8) x 15 = 9 x (8 x 15)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>51 x 30 = 30 x 51</p>",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "Name the Property:\n\n5 x 0 = 0",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "(6 x 4)  + (6 x 11)  = 6 x (4 + 11)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "(6 + 2) + 8 = 6 + (2 + 8)",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "4 + 9 = 9 + 4",
+    "standardId": "CCSS.6.EE.A.3"
+  },
+  {
+    "question": "<p>What do fraction bars represent?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots made 14.72 dollars each day for 5 weeks. How much money did she make?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "Boots loves cake. She bought 84 cakes that are each $4.20",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>What does it mean to compare fractions?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has petted 9 adult dogs. Each dog had 9 babies. Then all of those babies had 9 babies. How many babies are in total for Boots to pet.</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots had 10 pizzas with 8 slices each and 7 pies with 9 slices each. How many slices are there in total.</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots went to a hotel for a week that cost $4,900.00. If every day cost the same amount how much would she pay each day.</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has 23 books that have 325 pages each. How many pages are there in total?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "Who ate a greater amount, Aubree or Ella?",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has ¾ of a cookie what is an equivalent fraction to 3/4?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has 56 Pizzas that have 8 slices each. How many slices does Boots have.</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has 9,860 cookies left. If she had 30,000 before she ate how much cookies did she eat?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots read a book that has 345 pages and on each page there is 86 words. How many words are there in total? \"Too Much\"</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has 56 Cookies. Boots ate 16 already. Now she wants to divide the remaining cookies between 5 friends. How much will each friend get?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>What is a fraction?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots bought two jackets. The first one was $18.54 and the second one was $23.85 more than the first jacket. What is the total price of both jackets?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>How many Cookies does Boots have. Boots number of cookies is equivalent to 108➗X.             X is equivalent to 36➗ 9 </p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots has 329 gold in prodigy. Boots beat a monster and got 42 more gold than last time. Then boots spent 100 on a dog. How much does she have now.</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>Boots bought 83 chocolate chip cookies with 54 chocolate chips on each. How many chocolate chips are there?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "What is the purpose of using fraction bars in this video?",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "What fraction of her sandwich did Aubree eat?",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>What conclusion can be drawn about two-thirds and three-sixths?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "In a direct variation, y=39 when x=3. Find the value of y when x=2.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "y varies directly with x. When y = 39, x = 3. Find the value of y when x = 2.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>What is equivalent to one half?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "<p>What should you do first when comparing fractions on your own?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "The value of y varies directly with x. Which function represents the relationship between x and y if y = 14 when x = 6.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Is this a direct variation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Which of the given graphs is a direct variation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "If x and y vary directly, what is the missing value in the points (x, 4) and (-14, -8)?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Y varies directly with x, and y is 84 when x is 16. Which equation represents this situation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "y varies directly with x. When y is 16, x is 32. Which equation represents this situation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>Which is greater, two-thirds or three-sixths?</p>",
+    "standardId": "CCSS.6.NS.B.3"
+  },
+  {
+    "question": "Is this a direct variation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "What type of relationship is a direct variation.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "What ordered pair does a direct variation always go through when graphed?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>What is another name for constant of proportionality?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>What does \"k\" stand for in the direct variation equation?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>Which of the following is the equation format for direct variation?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Is the relationship in the table a direct variation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Is the relationship in the table a direct variation?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "8.  Find the unit rate of $97.50 for 15 pizzas.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "You spend $40 on 5 pounds of concrete. What is the unit rate in dollars per pound?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "The phrase \"y varies directly with x\" means a relationship is a direct variation.",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "A bag of marbles comes with 3 blue marbles, 2 red marbles, and 5 yellow marbles. What is the ratio of red to yellow?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>Determine if there is a constant of proportionality, <em>k.  </em></p><p>If there is a <em>k, </em>what is it?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Dannia can jog 2,000 feet in 4 minutes. If she jogs at the same rate, how many feet can she jog in 8 minutes?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "A class has 15 boys and 20 girls. What is the boy:girl ratio in simplest form?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>It cost me $46.80 to fill my 13-gallon gas tank. What was the price of gas <span style=\"color: rgb(73, 144, 226);\">per</span> gallon?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "Fernando bought 5 pencils for $1.00. What is the unit price per pencil?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>Your favorite restaurant sells 15 wings for $18. What is the cost per wing?</p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "If Justin can type 408 words in 4 minutes, how many words can he type per minute?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "What is the ratio to the picture shown, triangles to squares?",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<span>Sarah went into the local Dollar Store because they have so many deals!! The following deal that she was debating is <u>4 bars</u> of soap that cost <u>$5</u>. What would <u>8 bars</u> cost her?</span>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "<p>The list shows the number of viewers of an online music video each day for 5 consecutive days. </p><p><br/></p><p>3    12    48    192    768</p><p><br/></p><p>By what <strong>scale factor</strong> did the number of viewers change each day from the first day to the fifth day? </p>",
+    "standardId": "CCSS.6.RP.A.2"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Sebuah taman berbentuk setengah lingkaran memiliki jari-jari 3,5 meter. Di sepanjang tepi taman tersebut  ditanami  bunga  celosia  dengan jarak tanam  0,5 meter. Banyak tanaman celosia yang ditanam  adalah … batang.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.2",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Sebuah bak penampungan air dipasang satu kran besar dan satu  kran kecil. Jika kran besar yang dibuka,  bak penampungan air penuh dalam waktu 40 menit,  sedangkan jika kran kecil yang dibuka memerlukan waktu 60 menit. Apabila kedua kran dibuka bersama, waktu yang dibutuhkan untuk memenuhi bak penampungan air tersebut adalah ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Ibu mempunyai persediaan 3,5 kg kacang tanah, kemudian membeli lagi 2,75 kg.</p><p><br/></p><p>Sebanyak 60% dari berat kacang tanah tersebut untuk membuat rempeyek. Kacang tanah</p><p><br/></p><p>yang belum digunakan ada ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Ayah memiliki sebatang bambu yang terdiri atas 5 ruas. Panjang tiap-tiap ruas berturut- turut  sebagai berikut: 3,2 dm; 41 cm; 0,47 m; 520 mm; dan 55 cm. Ayah memotong bambu tersebut 2 m untuk dibuat tali. Panjang bambu yang tersisa  adalah ... cm</p><p> </p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Sebuah dinding digambar dengan skala 1 : 150. Panjang gambar 8 cm dan lebar 4 cm.</p><p><br/></p><p>Jika dinding tersebut dicat dengan biaya Rp25.000,00 setiap m². Biaya yang dibutuhkan untuk mengecat dinding seluruhnya adalah ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Diketahui titik-titik koordinat sebagai berikut: A(-2,2), B(6,3), C(5,-1), dan D(0,-2).</p><p><br/></p><p>Titik-titik tersebut dihubungkan secara berurutan membentuk bangun datar. Bangun datar</p><p><br/></p><p>yang terbentuk adalah ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>.   Seorang pedagang menjual durian dalam seminggu sebagai berikut:</p><p><br/></p><p>90, 83, 105, 82, 104, 110, dan 112.</p><p><br/></p><p>Rata-rata penjualan durian tersebut adalah ….</p><p><br/></p><p> </p><p> </p><p> </p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Hasil 1.545 : (-15) x (-21) adalah ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Jarak Rongkop - Patuk 45  km. Pak Yanto  mengendarai mobil dari Rongkop menuju .</p><p><br/></p><p>Patuk Ia berangkat pukul 10.30 WIB dengan kecepatan 50 km/jam. Pada waktu dan rute yang sama, Pak Parjo mengendarai mobilnya dari Patuk ke Rongkop dengan kecepatan</p><p>40 km/jam. Saat berpapasan Pak Parjo telah menempuh jarak ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Suatu bangun datar memiliki sifat- sifat sebagai berikut:</p><p><br/></p><p>1)  Memiliki dua pasang sisi yang sama panjang.</p><p><br/></p><p>2)  Memiliki sepasang sudut berhadapan sama besar.</p><p><br/></p><p>3)  Memiliki satu sumbu simetri</p><p><br/></p><p>4)  diagonalnya saling berpotongan tegak lurus</p><p><br/></p><p>Bangun datar yang sifat tersebut adalah ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "No valid text found in question",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Sebuah akuarium berbentuk balok, sisi dalam berukuran panjang 80 cm, lebar 40 cm, dan tinggi 40 cm. Akuarium  tersebut berisi penuh air. Sebagian air tersebut dipindahkan ke dalam akuarium lain berbentuk balok yang kosong dengan ukuran sisi dalam panjang 40 cm, lebar 20 cm, dan tinggi 35 cm. Tinggi permukaan air kedua akuarium sama. Tinggi permukaan air adalah ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p> Hasil dari  55 + ( –15.060 : 5) x 9 adalah ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "None of the provided questions match the standard CCSS.6.SP.A.2",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Hasil pendataan usia siswa kelas VI adalah sebagai berikut:</p><p><br/></p><p>12, 11, 12, 12, 13, 11, 13, 11, 13, 14, 11, 12, 11, 13,</p><p><br/></p><p>12, 13, 12, 11, 12, 13, 14, 12, 12, 11, 14, 11, 11, dan 12.</p><p><br/></p><p>Modus data tersebut adalah ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Hasil 2,5 jam + 8,2 menit – 36 detik =.... detik</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "None of the provided questions match the standard",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Diagram di atas menunjukkan produksi padi tiap tahun di suatu kecamatan. Produksi padi tertinggi terjadi pada tahun…",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Luas bangun di atas, yaitu ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Berikut ini diagram garis penjualan telur! Seorang pedagang dipasar induk pada bulan januari 2006 – juni 2006. Dari diagram tersebut jumlah telur yang terjual selama 6 bulan ( dari januari 2006 – juni 2006) adalah ....",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Olimpiade matematika yang diadakan Pemerintah Jawa Barat menyediakan 40 soal bagi setiap peserta. Setiap jawaban yang benar diberikan poin 4, jika salah diberikan poin (-2), dan jika tidak diisi diberi poin (-1). Hasan sebagai salah satu peserta olimpiade dapat menjawab benar sebanyak 30 soal dan salah sebanyak 6 soal. Total skor yang diperoleh Hasan, yaitu ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Pada acara Persari yang diadakan SD Cerdas, terdapat 48 siswa laki-laki dan 60 siswa perempuan. Siswa-siswa tersebut akan dibagi menjadi beberapa kelompok. Jika, jumlah siswa laki-laki dan perempuan disetiap kelompoknya sama, maka jumlah siswa perempuan di setiap kelompok yaitu ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Choose two words from those listed below to best describe the correlation between the two variables.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Sebuah lingkaran memiliki luas 3.850 cm2. Jika π=22/7, maka jari-jari lingkaran tersebut yaitu ....",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Jumlah sumbu simetri yang dimiliki oleh bangun datar di atas, yaitu ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "What type of correlation is shown?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Which of the following scatter plots show a non-linear correlation?</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Which of the following lines represents the line of best fit for the scatter plot?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Which sentence describes the relationship shown on this scatter plot?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "In a scatterplot, a cluster...",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "In a scatterplot, an outlier...",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "What is a line of best fit used for?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Hasil dari ∛2.744 × <span class=\"katex-container\" data-idx=\"0\" contenteditable=\"false\">&nbsp;<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math><semantics><mrow><msup><mn>7</mn><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">7^3</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.8641079999999999em;vertical-align:0em;\"></span><span class=\"mord\"><span class=\"mord\">7</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8641079999999999em;\"><span style=\"top:-3.113em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">3</span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;</span>&nbsp;, yaitu ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "What is the trend for this scatter plot",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "What type of correlation (association)?<br>The outside temperature and the amount of layers you wear.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>What would be the weight of a person who is 72 inches tall?</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>How long will Melissa wait if there are 6 people in front of her?</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>KPK dari 45, 48, dan 72, yaitu ….</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Pencerminan pada garis k memindahkan titik B ke titik ....</p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Using the points (6,70) & (9,95), what is the line of best fit equation?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "The scatter plot shows the relationship between the number of chapters and the total number of pages for several books. Use the trend line to predict how many chapters would be in a book with 180 pages.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "The scatterplot shows the temp, in degrees, outside a house every hour for 10 hours. Estimate the temp after 13 hours based off the trendline.",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Choose the scatter plot that best represents this relationship: <span style=\"color: rgb(73, 144, 226);\">The number of pets someone owns and the size of their shoes</span></p>",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>Lisa can fold 48 paper stars in 2 hours.</p><p>How many stars can she fold in 3 h?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "Find the slope for the trend line using points (2,2) and (4,3)",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "Sammy is selling his comic book collection on the internet.  The scatterplot shows how many comic books he has left at the end of each day.  Using the trend line, after how many days should Sammy predict to have 10 comic books left?",
+    "standardId": "CCSS.6.SP.A.2"
+  },
+  {
+    "question": "<p>A cake recipe calls for 1.5 cups of milk and 3 cups of flour. Seth made a mistake and used 12 cups of flour. How many cups of milk should he use to keep the proportions correct?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Two slices of Dan's Famous Pizza have 300</p><p>Calories. How many Calories would you expect to be in 6 slices of the same pizza?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Every 30 seconds, you can text 35 words. How many words can you type in 5 mins? </p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "The ratio of boys to girls in history class is 4 to 5. How many girls are in the class if there are 12 boys in the class?",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>6 cats eat 1 kg of fish. How many kilograms of fish do you need to feed 18 cats?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "Two slices of Dan's Famous Pizza have 230 Calories. How many Calories would you expect to be in 5 slices of the same pizza?",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>A packet of 500 sheets of paper has mass 2.5 kg.</p><p>Find the mass of one sheet of paper ? </p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>A photocopier can copy 16 pages per minute.</p><p>How many pages can copied in 7,5 minutes ?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p><span>If 4 coaches can carry 168 passengers,</span></p><p><span>how many passengers can 3 coaches carry?</span></p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "Harga 3 lusin pensil Rp 45.000,-. Harga 32 pensil tersebut adalah . . .",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "Harga 35 buku Rp 122.500,- Untuk membeli 24 buku tersebut diperlukan uang sebanyak . . .",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p> Diketahui A : B = 5 : 6. Jika nilai A = 20, maka nilai B adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Jika A : B = 3 : 4 dan A = 60, maka nilai B adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Umur ayah : umur ibu adalah 9 : 8. Selisih umur ayah dan ibu 5 tahun. Umur mereka masing-masing adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Perbandingan uang Yusuf dan Aisyah adalah 3 : 4. Jika uang Yusuf Rp 225.000,00 maka uang Aisyah adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "Harga 5 buku tulis Rp 3.500,-. Seorang anak mempunyai uang Rp 15.000,- yang akan dibelikan buku tulis yang sama sebanyak-banyaknya. Banyak uang kembalian yang diterima anak tersebut adalah . . .",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Perbandingan umur Ali dan Budi adalah 2 : 3. Jika umur Ali 12 tahun, maka umur Budi adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Kelereng Arman dan Rudi berjumlah 180 butir. Perbandingan kelereng Arman dan Rudi 4 : 5. Jumlah kelereng masing-masing adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Jika A : C = 4 : 5 dan C = 25, maka nilai A adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Jika harga 10 pensil adalah Rp 25.000,-, berapa harga 15 pensil tersebut?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Uang Bedu dan Benu berjumlah Rp 300.000. Jika uang Bedu Rp 175.000,00, maka perbandingan uang Bedu dan Benu adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Jika A : D = 2 : 3 dan D = 45, maka nilai A adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Harga 8 buku gambar Rp 48.000,-. Berapa harga 12 buku gambar tersebut?</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "<p>Perbandingan umur Siti dan Rina adalah 3 : 5. Jika umur Siti 15 tahun, maka umur Rina adalah ....</p>",
+    "standardId": "CCSS.6.RP.A.1"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "Additive relationship is where you add or subtract x and any variable in order to find y.",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "Multiplicative relationship is where you multiply or divide x and any number in order to solve for y.",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p> </p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "What is the correct equation for an additive relationship?",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Which of the following relationships will ALWAYS go through the y-axis when graphed on a coordinate plane?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "What is the correct equation for a multiplicative relationship?",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p> </p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Which of the following relationships will ALWAYS go through the origin when graphed on a coordinate plane?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Every 30 seconds, you can text 35 words. How many words can you type in 5 mins? </p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Lisa can fold 48 paper stars in 2 hours.</p><p>How many stars can she fold in 3 h?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Two slices of Dan's Famous Pizza have 300</p><p>Calories. How many Calories would you expect to be in 6 slices of the same pizza?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "The ratio of boys to girls in history class is 4 to 5. How many girls are in the class if there are 12 boys in the class?",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>6 cats eat 1 kg of fish. How many kilograms of fish do you need to feed 18 cats?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>A cake recipe calls for 1.5 cups of milk and 3 cups of flour. Seth made a mistake and used 12 cups of flour. How many cups of milk should he use to keep the proportions correct?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "Two slices of Dan's Famous Pizza have 230 Calories. How many Calories would you expect to be in 5 slices of the same pizza?",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>A packet of 500 sheets of paper has mass 2.5 kg.</p><p>Find the mass of one sheet of paper ? </p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p><span>If 4 coaches can carry 168 passengers,</span></p><p><span>how many passengers can 3 coaches carry?</span></p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "Simplify the expression. <br>x<sup>4</sup> (x<sup>12</sup>)",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>A photocopier can copy 16 pages per minute.</p><p>How many pages can copied in 7,5 minutes ?</p>",
+    "standardId": "CCSS.6.RP.A.3"
+  },
+  {
+    "question": "<p>Simplify the expression. </p><p>(6x<sup>2</sup>)(-3x<sup>5</sup>)</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "Simplify (c<sup>5</sup>)(c<sup>3</sup>)(c<sup>3</sup>)",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "Simplify (2m⁴)(5m²)",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "The product rule states that when multiplying powers with the same base __________________ the exponents.",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "Which is equivalent to 4 x 4 x 4 x 4 x 4",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "According to exponent rules, when we divide two powers with the same base we _______ the exponents. Example: h^8 / h^3",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{6^{26}}{6^4}\"></katex>&nbsp;<br><br></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{20x^7}{10x^5}\"></katex>&nbsp;<br><br></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p> (2a<sup>2</sup>b<sup>4</sup>z)(6a<sup>3</sup>b<sup>2</sup>z<sup>5</sup>)</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p>(x<sup>5</sup>)<sup>4</sup></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{3k^5}{9k^4}\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "According to exponent rules, when we <span style=\"color: #4990e2;\">raise a power</span><span style=\"color: #4990e2;\">&nbsp;to a power</span>&nbsp;we _______ the exponents.",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify <katex latex=\"\\frac{10x^4}{15x^2}\"></katex>&nbsp;.</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{x^{18}y^{15}}{x^6y^3}\"></katex>&nbsp;<br></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p>(2x<sup>3</sup>y)<sup>6</sup></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify:<br><br><katex latex=\"\\frac{a^5b^{10}}{a^3b^3}\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>(2ab)<sup>3</sup></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "Anything raised to a power of zero is always:",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Simplify the following expression:</p><p><br/></p><p> (-2r<sup>3</sup>p<sup>2</sup>m)<sup>3</sup>﻿</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-4\\right)^2\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "(5<sup>3</sup>x<sup>2</sup>y<sup>4</sup>)<sup>0</sup>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-5\\right)^3\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-2\\right)^6\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-4\\right)^4\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-4\\right)^5\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-3\\right)^4\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"-\\left(2\\right)^4\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-6\\right)^2\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-2\\right)^3\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-2\\right)^4\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p><katex latex=\"\\left(-2x^2y\\right)^2\"></katex>&nbsp;</p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "<p>Are these two equivalent:</p><p> 2<sup>2</sup> = (-2)<sup>2</sup></p>",
+    "standardId": "CCSS.6.EE.A.1"
+  },
+  {
+    "question": "2a + 5a =",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>10a - 6a = ...</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Hasil dari 3x + x = ...</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>10a - 6a = ...</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar dari 9a + 14ab – 17a",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Bentuk sederhana dari 3x - y + 3 + 2z - x + 3z -7 = ...",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Manakah suku-suku yang sejenis dari 2a + b - 4 + a ?",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Jumlah dari 2x dan 5x</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Bentuk sederhana dari 3x + 15y + 10 – 2x – 10y – 19 = ...",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>bentuk paling sederhana dari 7x - 4y + 6 - 4x + y - 6</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Jumlah dari 5a + 8 dan 8a + 3</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar 7x + 5y + 3x = ",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Hasil dari - 8b + 9b adalah ....</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar berikut : 3m - 4n + 7m =",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Sederhanakan bentuk aljabar 7 - 8m - m + 6 = ....</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "What is the correct equation for a multiplicative relationship?",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p> </p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "What is the correct equation for an additive relationship?",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Additive relationship is where you add or subtract x and any variable in order to find y.",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p> </p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>Which of the following relationships will ALWAYS go through the y-axis when graphed on a coordinate plane?</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "<p>What is the inverse of addition?</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>15 = v - 9</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>n - 8 = 13</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>-6 = f - 16</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>p - 10 = 21</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>98 = s + 22</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>p - 7 = -12</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>K + 4 = 35</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>What is the rule to follow when performing inverse operations?</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Which of the following relationships will ALWAYS go through the origin when graphed on a coordinate plane?</p>",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "Multiplicative relationship is where you multiply or divide x and any number in order to solve for y.",
+    "standardId": "CCSS.6.EE.A.2"
+  },
+  {
+    "question": "When solving an inequality, you leave the inequality symbol the same even if you divide by a negative coefficient to isolate the variable.",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Solve the inequality <katex latex=\"-4x < 16\"></katex>.</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "No question text found",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>-8x < 48</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Does the sign need to flip when solving?<br>-2x ≥ 22</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Solve<br>-5m&nbsp;&lt; 10</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Do I need to flip my sign?<br>-3x  ≥ 12</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "When solving an inequality, you leave the inequality symbol the same even if you divide by a negative coefficient to isolate the variable.",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Solve<br>-5m&nbsp;&lt; 10</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>What step will solve the below equation?</p><p><br/></p><p>8 = 2 + r</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Simplify the equation: -9d = -81</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>What is the slope for the following graph?</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Do I need to flip my sign?<br>-3x  ≥ 12</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "An inequality is shown Select the inequality symbol and enter a value to represent the solution to the inequality. p​ <blank id=\"9phsX7-jOH5Q}\"></blank> ​ <blank id=\"PGC1LfiwPqw6}\"></blank> if 2p < 30",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Solve and graph the inequality.<br></p><katex latex=\"\\frac{x}{-19}>1\"></katex></p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>Does the sign need to flip when solving?<br>-2x ≥ 22</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "What is the unit rate in this proportional relationship?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Solve and graph the inequality.<br>\\frac{x}{-19}&gt;1</p>",
+    "standardId": "CCSS.6.EE.B.5"
+  },
+  {
+    "question": "<p>What is the slope (in miles per hour) based on the table?</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>What is the slope of the graph?</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Find the slope",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Find the slope",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Which of the following rates of change represents the graph shown?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Dev keeps a record in graph form of how far his car travels and the number of gallons of gasoline it uses.<br>What is the slope of the graph?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Find the unit rate:  $3.60 for 3 pounds of apples. How much does it cost for 1 pound of apples?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>What is the unit rate for the rain fall?</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>2a + 5a =</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "How much money would you make in 6 hours?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>10a - 6a = ...</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar 7x + 5y + 3x = ",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Which graph is proportional?</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>10a - 6a = ...</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Bentuk sederhana dari 3x - y + 3 + 2z - x + 3z -7 = ...",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Jumlah dari 2x dan 5x</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Hasil dari - 8b + 9b adalah ....</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Jumlah dari 5a + 8 dan 8a + 3</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar berikut : 3m - 4n + 7m =",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Hasil dari 3x + x = ...</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Sederhanakan bentuk aljabar dari 9a + 14ab – 17a",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>bentuk paling sederhana dari 7x - 4y + 6 - 4x + y - 6</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Manakah suku-suku yang sejenis dari 2a + b - 4 + a ?",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "Bentuk sederhana dari 3x + 15y + 10 – 2x – 10y – 19 = ...",
+    "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "<p>Sederhanakan bentuk aljabar 7 - 8m - m + 6 = ....</p>",
+    "standardId": "CCSS.6.EE.B.6"
+  }
+]
