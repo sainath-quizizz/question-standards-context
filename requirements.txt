@@ -1,0 +1,25 @@
+# Dependencies for embeddings_pipeline.ipynb
+# Install: pip install -r requirements.txt
+# Then open embeddings_pipeline.ipynb for instructions
+
+beautifulsoup4>=4.12.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+numpy>=1.26.0
+pandas>=2.1.0
+pinecone>=5.0.0
+python-dotenv>=1.0.0
+pypdf>=4.0.0
+rich>=13.7.0
+tiktoken>=0.7.0
+typer>=0.9.0
+unstructured>=0.14.0
+
+# Embedding providers (choose one or more)
+sentence-transformers>=2.2.0  # Local embeddings (default, no API key)
+voyageai>=0.2.0  # Voyage AI (recommended by Anthropic)
+openai>=1.0.0  # OpenAI embeddings
+
+# LLM providers for Q&A (optional, choose one)
+anthropic>=0.36.0  # Claude for question answering
+# openai already listed above for GPT

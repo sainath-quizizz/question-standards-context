@@ -3730,5 +3730,5165 @@
   {
     "question": "<p>Sederhanakan bentuk aljabar 7 - 8m - m + 6 = ....</p>",
     "standardId": "CCSS.6.EE.B.6"
+  },
+  {
+    "question": "What is the quotient of 144 divided by 12?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Divide 256 by 16 and express your answer as a whole number.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 675 divided by 25?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Calculate 1,248 ÷ 24.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Find the quotient when 3,600 is divided by 45.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 528 divided by 22?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Divide 1,089 by 33.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is the result of 2,016 ÷ 42?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Calculate 875 divided by 35.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 1,764 ÷ 36?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Find the quotient of 4,320 divided by 54.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 2,808 divided by 48?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Divide 1,575 by 63.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 3,192 ÷ 57?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Calculate 2,380 divided by 68.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is the quotient when 4,095 is divided by 65?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Find 5,616 ÷ 72.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 3,906 divided by 66?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Divide 2,975 by 85.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 6,384 ÷ 84?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Calculate 4,536 divided by 96.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 5,265 divided by 75?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Find the quotient of 7,452 ÷ 92.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 8,100 divided by 108?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Divide 6,720 by 112.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 9,315 ÷ 105?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Calculate 7,560 divided by 120.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is 8,925 divided by 119?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "Find 10,584 ÷ 126.",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is the result of 11,200 divided by 140?",
+    "standardId": "GA.MA.6.NR.2.1"
+  },
+  {
+    "question": "What is an algebraic expression?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for five more than a number x.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents three times a number decreased by 7?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How do you write 'twice a number plus 8' as an expression?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for the product of 6 and a number y?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for a number divided by 4.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents 10 less than a number n?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How would you express 'a number increased by 12' algebraically?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for half of a number minus 3?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for the sum of a number and 15.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents 9 decreased by twice a number?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How do you write 'the quotient of a number and 5' as an expression?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for three times a number plus 4?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for 20 minus a number x.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents a number multiplied by 7 and then reduced by 2?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How would you express 'one-third of a number' algebraically?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for the difference between 25 and a number?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for four times a number increased by 6.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents a number squared?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How do you write 'the sum of twice a number and 11' as an expression?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for 8 more than the product of 3 and a number?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for a number divided by 2, then add 5.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents the product of 9 and the sum of a number and 3?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How would you express 'a number decreased by its half' algebraically?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for triple a number minus 10?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for the quotient of 100 and a number.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What expression represents 5 times the difference of a number and 4?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "How do you write 'a number plus 7, all divided by 2' as an expression?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the expression for the sum of a number and its double?",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "Write an expression for 6 less than the product of a number and 8.",
+    "standardId": "GA.MA.6.PAR.6"
+  },
+  {
+    "question": "What is the greatest common factor of 24 and 36?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 45 and 60.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 18 and 48?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 32 and 56.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 72 and 90?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 28 and 42.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 54 and 81?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 64 and 96.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 35 and 63?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 40 and 100.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 48 and 84?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 50 and 75.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 21 and 49?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 30 and 45.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 66 and 88?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 52 and 78.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 27 and 63?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 80 and 120.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 44 and 66?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 70 and 105.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 36 and 60?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 55 and 77.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 39 and 65?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 56 and 72.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 85 and 102?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 91 and 119.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 68 and 102?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Calculate the GCF of 75 and 125.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the greatest common factor of 95 and 133?",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "Find the GCF of 104 and 130.",
+    "standardId": "GA.MA.6.NR.2.3"
+  },
+  {
+    "question": "What is the area of a rectangle with length 8 cm and width 5 cm?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a square with side length 12 inches.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a triangle with base 10 m and height 6 m?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a rectangle that is 15 feet long and 9 feet wide.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a parallelogram with base 14 cm and height 7 cm?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a triangle with base 8 inches and height 11 inches.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a square with side length 9 meters?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a rectangle with dimensions 20 cm by 13 cm.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a triangle with base 16 feet and height 5 feet?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 18 m and height 4 m.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a rectangle measuring 25 inches by 6 inches?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a square with side length 7 cm.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a triangle with base 12 m and height 9 m?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 22 feet and height 3 feet.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a rectangle with length 30 cm and width 11 cm?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a triangle with base 14 inches and height 8 inches.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a square with side length 15 meters?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 20 cm and height 6 cm?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a rectangle that is 17 feet by 10 feet?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a triangle with base 24 m and height 7 m.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a square with side length 11 inches?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 26 feet and height 5 feet.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a rectangle measuring 19 cm by 12 cm?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a triangle with base 18 inches and height 10 inches.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a square with side length 13 meters?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 28 cm and height 8 cm.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a rectangle with dimensions 21 feet by 14 feet?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Calculate the area of a triangle with base 20 m and height 12 m.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "What is the area of a square with side length 16 inches?",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Find the area of a parallelogram with base 32 feet and height 9 feet.",
+    "standardId": "GA.MA.6.GSR.5.1"
+  },
+  {
+    "question": "Convert 0.75 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction is equivalent to 0.6?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.25 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.8 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction represents 0.5?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.125 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.4 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction is equivalent to 0.875?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.2 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.625 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction represents 0.15?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.375 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.7 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction is equivalent to 0.3?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.05 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.85 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction represents 0.45?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.225 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.95 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction is equivalent to 0.35?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.16 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.12 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction represents 0.65?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.175 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.325 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction is equivalent to 0.55?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.275 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Convert 0.425 to a fraction in simplest form.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What fraction represents 0.575?",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "Express 0.725 as a fraction.",
+    "standardId": "GA.MA.6.NR.4.4"
+  },
+  {
+    "question": "What is 3/4 + 1/4?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 5/6 - 1/3.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 2/5 + 3/10?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the sum of 7/8 and 1/2.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 4/9 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 3/5 + 2/15.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 5/12 - 1/4?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the difference between 11/12 and 2/3.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 1/6 + 5/18?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 7/10 - 2/5.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 3/8 + 5/16?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the sum of 9/10 and 1/5.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 5/6 - 1/2?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 4/15 + 1/3.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 7/12 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the difference between 13/15 and 3/5.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 2/9 + 5/18?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 8/9 - 1/3.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 5/8 + 3/16?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the sum of 11/15 and 1/5.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 7/9 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 3/10 + 7/20.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 5/7 - 2/14?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the difference between 17/18 and 2/3.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 4/7 + 3/14?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 11/12 - 5/6.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 2/3 + 5/12?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Find the sum of 13/20 and 1/4.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is 8/15 - 1/5?",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "Calculate 9/16 + 1/8.",
+    "standardId": "GA.MA.6.NR.4.7"
+  },
+  {
+    "question": "What is the value of 2³?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 5².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 10³?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find the value of 4².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 3⁴?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 6².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 2⁵?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 7².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 8²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 2⁴.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 9²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 3³.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 11²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 2⁶.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 12²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 5³.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 4³?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 13².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 10²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 2⁷.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 15²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 6³.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 14²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 3⁵.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 20²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 2⁸.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the value of 7³?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Find 16².",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is 25²?",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "Calculate 9³.",
+    "standardId": "GA.MA.6.NR.1.3"
+  },
+  {
+    "question": "What is the least common multiple of 4 and 6?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 8 and 12.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 5 and 15?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 6 and 9.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 10 and 15?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 12 and 18.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 7 and 14?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 8 and 20.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 9 and 12?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 6 and 10.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 15 and 20?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 4 and 14?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 16 and 24?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 18 and 24.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 5 and 12?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 14 and 21.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 10 and 25?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 8 and 18.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 12 and 16?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 9 and 15.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 20 and 30?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 7 and 21.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 6 and 8?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 15 and 25.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 11 and 22?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 10 and 12.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 18 and 27?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Calculate the LCM of 14 and 28.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "What is the least common multiple of 16 and 20?",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "Find the LCM of 24 and 36.",
+    "standardId": "GA.MA.6.NR.2.5"
+  },
+  {
+    "question": "If x = 5, what is the value of 3x + 7?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 2y - 4 when y = 8.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 5a + 3 when a = 6?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If n = 12, what is 4n - 15?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 7b + 2 when b = 3.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 9 - 2c when c = 4?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If x = 10, what is x/2 + 6?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 3m + 8 when m = 7.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 4p - 5 when p = 9?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If y = 15, what is 2y/3 + 1?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 6k - 11 when k = 5.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 8 + 3t when t = 4?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If z = 20, what is z/4 - 2?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 5w + 12 when w = 6.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 10 - 3r when r = 2?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If a = 14, what is 2a + 3?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 4s - 7 when s = 11.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 7 + 2d when d = 8?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If h = 18, what is h/3 + 5?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 9j - 6 when j = 7.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 3v + 4 when v = 10?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If q = 24, what is q/6 + 9?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 8u - 13 when u = 8?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 11 + 4f when f = 5?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If g = 16, what is 3g/4 - 3?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 6e + 7 when e = 9.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 12 - 5i when i = 2?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "If l = 21, what is 2l/7 + 8?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "Evaluate 7n - 10 when n = 6.",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is the value of 5 + 3o when o = 11?",
+    "standardId": "GA.MA.6.PAR.7.4"
+  },
+  {
+    "question": "What is 3 × 24?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 15 × 8.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 12 and 17?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 25 × 6.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 18 × 14?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 9 × 23.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 16 and 19?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 27 × 5.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 13 × 22?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 21 × 11.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 14 and 26?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 32 × 7.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 19 × 15?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 28 × 9.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 17 and 24?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 35 × 8.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 22 × 18?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 16 × 25.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 29 and 12?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 42 × 6.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 26 × 13?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 38 × 7.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 31 and 11?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 45 × 9.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 23 × 16?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 33 × 14?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is the product of 27 and 19?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Find 48 × 5.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "What is 36 × 12?",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Calculate 41 × 8.",
+    "standardId": "GA.MA.6.NR.2.2"
+  },
+  {
+    "question": "Evaluate the expression 5 + 8 × 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 12 - 4 ÷ 2?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate 3 × (6 + 4).",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 20 ÷ 5 + 3?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 8 + 6 × 3 - 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of (15 - 7) × 2?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate 24 ÷ 6 + 5 × 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 10 + 8 ÷ 4?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 6 × 3 - 9 ÷ 3.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 18 - 2 × 5?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate (9 + 3) ÷ 4.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 7 × 2 + 6?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 16 ÷ 4 + 3 × 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 25 - 10 ÷ 2?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate 5 × (8 - 3).",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 14 + 6 ÷ 2?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 9 × 2 - 12 ÷ 4.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of (20 - 8) ÷ 3?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate 11 + 4 × 3.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 30 ÷ 6 + 7?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 8 × 3 - 5 × 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 28 ÷ 7 + 9?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate (12 + 8) ÷ 5.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 13 - 6 ÷ 3?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 7 + 5 × 4.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 36 ÷ 9 + 2 × 3?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Calculate 15 - 3 × 4.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is (18 + 6) ÷ 4?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "Evaluate 10 × 2 - 8 ÷ 2.",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is the value of 22 + 12 ÷ 3?",
+    "standardId": "GA.MA.6.PAR.6.1"
+  },
+  {
+    "question": "What is 2/5 × 3/4?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 3/8 × 2/3.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 5/6 and 4/5?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 1/2 × 7/9.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 4/7 × 3/8?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 5/9 × 2/5.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 3/4 and 5/6?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 7/10 × 2/7.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 2/3 × 5/8?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 4/9 × 3/4.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 6/7 and 2/3?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 3/5 × 5/9.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 7/8 × 4/7?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 5/12 × 3/5.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 2/9 and 3/4?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 8/9 × 1/2.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 3/10 × 5/6?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 4/5 × 7/8.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 5/8 and 4/9?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 2/7 × 5/6.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 9/10 × 2/3?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 3/7 × 4/5.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 7/9 and 3/8?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 5/11 × 2/5.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 4/6 × 3/7?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 6/8 × 5/9.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is the product of 7/12 and 4/5?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Find 8/15 × 3/4.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "What is 5/7 × 6/11?",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Calculate 9/16 × 2/3.",
+    "standardId": "GA.MA.6.NR.3.5"
+  },
+  {
+    "question": "Simplify the expression 5x + 3x.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 7y - 2y + 4y.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 8a + 5 - 3a.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 6b - 2 + 4b + 7.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 9c + 2c - 5c.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 4d + 3 - d + 8.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 10e - 6e + 2e.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 7f + 5 - 3f - 2.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 12g - 4g + 3g.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 5h + 9 - 2h + 4.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 8j - 3j - 2j.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 6k + 7 - k - 5.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 15m - 7m + 4m.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 9n - 6 + 3n + 2.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 11p - 5p + 3p.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 8q + 4 - 3q - 7.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 13r - 6r + 2r.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 7s - 8 + 5s + 3.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 14t - 9t + 4t.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 10u + 6 - 4u - 2.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 16v - 8v + 3v.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 12w - 5 + 2w + 9.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 18x - 11x + 5x.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 9y + 7 - 6y - 4.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 20z - 13z + 6z.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 11a - 3 + 4a + 8.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify 17b - 9b + 7b.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 13c + 5 - 7c - 2.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Simplify the expression 19d - 12d + 8d.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Combine like terms: 15e - 6 + 3e + 4.",
+    "standardId": "GA.MA.6.PAR.6.4"
+  },
+  {
+    "question": "Solve the inequality x + 5 > 12.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to y - 3 < 8.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 2a ≥ 14.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to b/3 ≤ 4.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality c + 7 > 15.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to d - 6 < 10.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 3e ≥ 21.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to f/2 ≤ 9.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality g + 4 > 13.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to h - 8 < 5.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 4j ≥ 28.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to k/5 ≤ 3.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality m + 9 > 20.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to n - 7 < 12.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 5p ≥ 35.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to q/4 ≤ 6.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality r + 6 > 18.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to s - 5 < 14.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 6t ≥ 42.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to u/3 ≤ 7.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality v + 8 > 22.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to w - 9 < 11.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 7x ≥ 49.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to y/6 ≤ 5.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality z + 10 > 25.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to a - 4 < 16.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality 8b ≥ 56.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to c/7 ≤ 4.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Solve the inequality d + 11 > 28.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Find the solution to e - 12 < 8.",
+    "standardId": "GA.MA.6.PAR.8.2"
+  },
+  {
+    "question": "Graph the inequality x < 5 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent y ≥ 3 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality a > -2 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent b ≤ 7 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality c < 10 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent d ≥ -4 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality e > 0 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent f ≤ 6 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality g < 8 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent h ≥ 1 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality j > -5 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent k ≤ 9 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality m < 12 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent n ≥ -3 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality p > 4 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent q ≤ 11 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality r < 15 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent s ≥ -1 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality t > 2 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent u ≤ 13 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality v < 18 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent w ≥ -6 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality x > 7 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent y ≤ 14 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality z < 20 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent a ≥ -2 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality b > 9 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent c ≤ 16 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Graph the inequality d < 22 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "Represent e ≥ 5 on a number line.",
+    "standardId": "GA.MA.6.PAR.8.4"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with length 10 cm and width 6 cm?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a square with side length 8 inches.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 5 m, 7 m, and 9 m?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a rectangle that is 12 feet long and 7 feet wide.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a square with side length 11 meters?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a triangle with sides 6 cm, 8 cm, and 10 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with dimensions 15 inches by 9 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a square with side length 13 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 12 m, 15 m, and 18 m?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a rectangle measuring 18 cm by 11 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a square with side length 14 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a triangle with sides 9 feet, 12 feet, and 15 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with length 20 m and width 13 m?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a square with side length 16 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 7 inches, 11 inches, and 14 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a rectangle that is 22 feet by 14 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a square with side length 17 meters?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a triangle with sides 10 cm, 13 cm, and 16 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with dimensions 25 inches by 15 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a square with side length 19 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 14 m, 17 m, and 20 m?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a rectangle measuring 28 cm by 16 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a square with side length 21 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a triangle with sides 11 feet, 15 feet, and 19 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with length 30 m and width 18 m?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a square with side length 23 cm.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 13 inches, 17 inches, and 21 inches?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Calculate the perimeter of a rectangle that is 32 feet by 20 feet.",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is the perimeter of a square with side length 25 meters?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "Find the perimeter of a triangle with sides 16 cm, 19 cm, and 24 cm?",
+    "standardId": "GA.MA.6.GSR.5.2"
+  },
+  {
+    "question": "What is 3/8 + 1/8?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 5/12 + 7/12.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 2/9 and 4/9?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 7/10 + 3/10.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 4/15 + 8/15?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 9/16 + 5/16.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 3/11 and 6/11?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 11/20 + 7/20.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 5/13 + 9/13?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 8/17 + 6/17.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 7/14 and 5/14?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 13/18 + 5/18.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 9/19 + 7/19?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 11/22 + 9/22.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 6/25 and 14/25?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 15/24 + 9/24.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 7/26 + 13/26?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 17/30 + 11/30.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 8/27 and 16/27?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 19/32 + 13/32.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 10/33 + 17/33?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 21/36 + 15/36.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 11/35 and 19/35?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 23/40 + 17/40.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 12/37 + 20/37?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 25/42 + 19/42.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is the sum of 13/39 and 21/39?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Find 27/44 + 21/44.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 14/41 + 23/41?",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "Calculate 29/48 + 23/48.",
+    "standardId": "GA.MA.6.NR.4.1"
+  },
+  {
+    "question": "What is 7/8 - 3/8?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 11/12 - 5/12.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 9/10 and 4/10?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 13/15 - 7/15.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 14/16 - 6/16?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 17/18 - 9/18.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 19/20 and 11/20?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 21/24 - 13/24.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 23/25 - 15/25?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 25/27 - 17/27.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 26/28 and 18/28?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 29/30 - 21/30.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 31/32 - 23/32?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 33/35 - 25/35.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 34/36 and 26/36?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 37/40 - 29/40.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 39/42 - 31/42?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 41/45 - 33/45.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 43/48 and 35/48?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 45/50 - 37/50.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 47/52 - 39/52?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 49/54 - 41/54.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 51/56 and 43/56?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 53/60 - 45/60.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 55/63 - 47/63?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 57/64 - 49/64.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the difference between 59/66 and 51/66?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Find 61/70 - 53/70.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is 63/72 - 55/72?",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "Calculate 65/75 - 57/75.",
+    "standardId": "GA.MA.6.NR.3.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with length 5 cm, width 3 cm, and height 4 cm?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 6 inches.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism measuring 8 m by 5 m by 3 m?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 7 feet.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with dimensions 10 cm by 6 cm by 4 cm?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 9 meters.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism that is 12 inches by 7 inches by 5 inches?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 8 cm.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism measuring 15 feet by 9 feet by 6 feet?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 10 inches.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with length 14 m, width 8 m, and height 7 m?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 11 cm.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with dimensions 18 inches by 10 inches by 8 inches?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 12 feet.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism measuring 20 cm by 12 cm by 9 cm?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 13 meters.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism that is 16 feet by 11 feet by 7 feet?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 14 inches.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with length 22 m, width 13 m, and height 10 m?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 15 cm.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with dimensions 25 inches by 15 inches by 12 inches?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 16 feet.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism measuring 24 cm by 14 cm by 11 cm?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 17 meters.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism that is 28 feet by 16 feet by 13 feet?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 18 inches.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with length 30 m, width 18 m, and height 15 m?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Calculate the volume of a cube with edge length 19 cm.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "What is the volume of a rectangular prism with dimensions 32 inches by 20 inches by 16 inches?",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Find the volume of a cube with edge length 20 feet.",
+    "standardId": "GA.MA.6.GSR.5.3"
+  },
+  {
+    "question": "Identify the coefficient in the term 7x.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the constant in the expression 5y + 9?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the variable in the term 12a.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the coefficient in the expression 8b - 3?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the constant in the expression 4c + 11.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the variable in the term 15d?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the coefficient in the expression 6e + 7.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the constant in the expression 9f - 5?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the variable in the term 20g.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the coefficient in the expression 11h + 4?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the constant in the expression 3j - 8?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the variable in the term 14k?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the coefficient in the expression 10m + 6.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the constant in the expression 7n - 12?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the variable in the term 18p.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the coefficient in the expression 13q + 2?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the constant in the expression 5r - 9?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the variable in the term 22s?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the coefficient in the expression 16t + 8.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the constant in the expression 9u - 7?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the variable in the term 25v.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the coefficient in the expression 19w + 3?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the constant in the expression 6x - 10?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the variable in the term 28y?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the coefficient in the expression 21z + 5.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the constant in the expression 8a - 6?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the variable in the term 30b.",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the coefficient in the expression 24c + 9?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Identify the constant in the expression 11d - 4?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "What is the variable in the term 35e?",
+    "standardId": "GA.MA.6.PAR.6.2"
+  },
+  {
+    "question": "Write the number 4,567 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 3,289 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 7,845?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write 9,123 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 5,678 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 2,456?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write the number 8,901 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 6,734 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 1,892?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write 4,321 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 7,065 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 9,540?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write the number 3,817 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 5,209 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 8,476?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write 2,653 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 6,904 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 1,738?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write the number 4,562 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 9,281 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 7,395?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write 3,146 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 5,827 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 8,019?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write the number 2,584 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 6,473 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 9,706?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Write 4,918 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "Express 1,652 in expanded form.",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is the expanded form of 7,230?",
+    "standardId": "GA.MA.6.NR.1.1"
+  },
+  {
+    "question": "What is 2/3 + 1/6?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 3/4 + 1/8.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 1/2 and 1/5?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 3/5 + 1/10.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 5/6 + 1/12?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 2/7 + 1/14.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 4/9 and 1/3?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 5/8 + 1/4.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 3/10 + 2/5?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 7/12 + 1/6.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 2/9 and 1/3?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 5/7 + 2/14.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 4/11 + 2/22?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 7/15 + 1/5.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 3/8 and 1/4?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 8/9 + 1/3.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 5/12 + 1/6?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 9/10 + 1/5.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 6/7 and 1/14?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 7/16 + 1/8.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 4/13 + 3/26?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 11/15 + 1/5.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 7/18 and 1/6?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 9/20 + 1/4.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 5/14 + 1/7?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 11/12 + 1/6.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is the sum of 8/17 and 2/34?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Find 13/15 + 1/5.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "What is 9/22 + 2/11?",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Calculate 17/20 + 1/4.",
+    "standardId": "GA.MA.6.NR.3.2"
+  },
+  {
+    "question": "Solve the equation x + 7 = 15.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of y in y - 5 = 12.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 3a = 24.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of b in b/4 = 6.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation c + 9 = 21.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of d in d - 8 = 14.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 5e = 35.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of f in f/3 = 9.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation g + 11 = 28.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of h in h - 6 = 19.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 6j = 42.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of k in k/5 = 7.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation m + 13 = 35.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of n in n - 9 = 16.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 7p = 56.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of q in q/8 = 5.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation r + 15 = 42.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of s in s - 11 = 23.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 8t = 72.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of u in u/6 = 9.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation v + 17 = 49.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of w in w - 13 = 27.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 9x = 81.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of y in y/7 = 8.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation z + 19 = 56.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of a in a - 15 = 31.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation 10b = 90.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of c in c/9 = 6.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Solve the equation d + 21 = 63.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Find the value of e in e - 17 = 38.",
+    "standardId": "GA.MA.6.PAR.7.1"
+  },
+  {
+    "question": "Use the distributive property to expand 3(x + 5).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 4(y + 7) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 5(a - 3).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 6(b + 4) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 7(c - 2).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 2(d + 9) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 8(e - 5).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 9(f + 6) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 10(g - 4).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 3(h + 8) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 11(j - 7).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 4(k + 10) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 12(m - 6).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 5(n + 11) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 13(p - 8).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 6(q + 9) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 14(r - 5).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 7(s + 12) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 15(t - 9).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 8(u + 7) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 16(v - 10).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 9(w + 13) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 17(x - 11).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 10(y + 8) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 18(z - 12).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 11(a + 6) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 19(b - 13).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 12(c + 14) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Use the distributive property to expand 20(d - 15).",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "Expand 13(e + 9) using the distributive property.",
+    "standardId": "GA.MA.6.NR.2.6"
+  },
+  {
+    "question": "What is 3/4 ÷ 1/2?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 2/3 ÷ 1/6.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 5/8 divided by 1/4?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 4/5 ÷ 2/5.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 7/10 ÷ 1/5?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 3/7 ÷ 1/14.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 5/9 divided by 1/3?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 8/11 ÷ 2/11.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 9/10 ÷ 3/5?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 4/9 ÷ 2/9.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 7/12 divided by 1/6?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 5/6 ÷ 1/3.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 11/15 ÷ 2/5?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 6/7 ÷ 3/14.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 8/9 divided by 2/3?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 7/8 ÷ 1/4.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 13/16 ÷ 1/8?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 9/11 ÷ 3/11.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 10/13 divided by 2/13?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 11/12 ÷ 1/6.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 14/15 ÷ 2/5?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 7/9 ÷ 1/3.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 15/16 divided by 3/8?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 12/13 ÷ 4/13.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 17/18 ÷ 1/6?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 13/14 ÷ 1/7.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is the quotient of 16/17 divided by 4/17?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Find 19/20 ÷ 1/4.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "What is 15/17 ÷ 3/17?",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Calculate 18/19 ÷ 2/19.",
+    "standardId": "GA.MA.6.NR.4.3"
+  },
+  {
+    "question": "Write an equation for: A number increased by 8 equals 20.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Five times a number is 45.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number decreased by 6 equals 14.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 3 equals 7.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: The sum of a number and 12 is 30.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Four times a number equals 32.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number minus 9 equals 15.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 5 equals 8.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number plus 15 equals 38.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Six times a number is 54.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number decreased by 11 equals 22.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 4 equals 9.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: The sum of a number and 18 is 45.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Seven times a number equals 63.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number minus 13 equals 27.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 6 equals 7.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number increased by 20 equals 55.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Eight times a number is 72.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number decreased by 16 equals 34.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 7 equals 6.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: The sum of a number and 22 is 60.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Nine times a number equals 81.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number minus 19 equals 41.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 8 equals 5.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number plus 25 equals 70.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Ten times a number is 90.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: A number decreased by 21 equals 49.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: A number divided by 9 equals 4.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Write an equation for: The sum of a number and 28 is 75.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "Create an equation for: Eleven times a number equals 99.",
+    "standardId": "GA.MA.6.PAR.7"
+  },
+  {
+    "question": "What place value does the digit 7 have in the number 37,542?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 8 in 82,963.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 5 in 651,829?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 4 in 249,736.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 9 in 19,485?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 6 in 563,207.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 3 in 342,916?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 2 in 728,541?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 1 in 81,674?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 7 in 175,329.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 8 in 986,142?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 5 in 54,783.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 4 in 647,291?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 9 in 392,856.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 6 in 26,918?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 3 in 738,462.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 2 in 92,517?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 1 in 814,629.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 7 in 571,384?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 8 in 48,725.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 5 in 852,196?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 4 in 146,573.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 9 in 729,461?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 6 in 96,348.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 3 in 531,827?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 2 in 628,915.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 1 in 91,652?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 7 in 874,236.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the value of the digit 8 in 38,519?",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "Identify the place value of 5 in 459,783.",
+    "standardId": "GA.MA.6.NR.1"
+  },
+  {
+    "question": "What is the prime factorization of 24?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 36.",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 48?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 60.",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 72?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 90.",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 100?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 84.",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 56?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 64.",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 75?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 96?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 108?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 120?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 135?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 144?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 150?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 162?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 180?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 200?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 216?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 225?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 240?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 250?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 270?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 288?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 300?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 324?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is the prime factorization of 360?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "Find the prime factorization of 400?",
+    "standardId": "GA.MA.6.NR.2.4"
+  },
+  {
+    "question": "What is 2/3 ÷ 4?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 3/5 ÷ 2.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 5/8 divided by 3?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 4/7 ÷ 5.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 7/9 ÷ 6?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 5/6 ÷ 4.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 8/11 divided by 2?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 9/10 ÷ 3.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 3/4 ÷ 5?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 7/12 ÷ 4.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 11/15 divided by 3?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 5/9 ÷ 2.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 13/16 ÷ 4?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 9/14 ÷ 3.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 11/18 divided by 2?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 7/10 ÷ 5.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 15/17 ÷ 3?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 8/13 ÷ 4.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 13/20 divided by 2?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 11/12 ÷ 6.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 17/19 ÷ 5?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 9/16 ÷ 3.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 14/21 divided by 2?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 13/15 ÷ 4.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 19/22 ÷ 3?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 11/14 ÷ 2.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is the quotient of 16/25 divided by 4?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Find 15/18 ÷ 5.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "What is 21/23 ÷ 3?",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Calculate 13/17 ÷ 2.",
+    "standardId": "GA.MA.6.NR.3.6"
+  },
+  {
+    "question": "Write an inequality for: A number is greater than 10.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is less than or equal to 15.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is at least 20.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is fewer than 8.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is no more than 25.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number exceeds 12.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is at most 18.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is greater than or equal to 9.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is below 30.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is at least 14.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is less than 22.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is no less than 16.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is more than 7.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is at most 35.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is greater than or equal to 11.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is under 40.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is at least 19.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is less than or equal to 28.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number exceeds 13.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is no more than 45.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is greater than 17.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is at most 24.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is at least 21.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is below 50.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is less than 32.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is no less than 23.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is more than 26.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is at most 55.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Write an inequality for: A number is greater than or equal to 27.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Create an inequality for: A number is fewer than 60.",
+    "standardId": "GA.MA.6.PAR.8.1"
+  },
+  {
+    "question": "Compare 3/4 and 2/3 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 5/8 and 7/12 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 2/5 and 3/7 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 4/9 and 5/11 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 7/10 and 3/4 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 5/6 and 11/12 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 3/8 and 2/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 7/9 and 5/6 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 4/7 and 5/8 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 8/11 and 3/4 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 9/10 and 7/8 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 5/12 and 2/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 11/15 and 3/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 7/16 and 1/2 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 13/18 and 2/3 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 6/7 and 5/6 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 9/14 and 2/3 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 11/20 and 1/2 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 8/9 and 11/12 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 7/12 and 3/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 13/16 and 4/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 5/9 and 4/7 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 17/20 and 5/6 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 9/11 and 4/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 14/15 and 19/20 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 7/13 and 3/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 11/18 and 3/5 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 15/16 and 7/8 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 8/13 and 5/8 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Compare 19/24 and 3/4 using <, >, or =.",
+    "standardId": "GA.MA.6.NR.4"
+  },
+  {
+    "question": "Round 4,567 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 8,234 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 6,789 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 9,456 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 3,821 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 7,345 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 2,678 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 5,492 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 8,916 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 1,234 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 6,587 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 9,273 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 4,821 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 7,165 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 3,549 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 8,392 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 2,746 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 5,618 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 9,127 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 4,953 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 6,284 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 1,876 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 7,419 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 8,765 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 3,592 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 5,238 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 9,847 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 2,461 to the nearest thousand.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 6,729 to the nearest hundred.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "Round 4,385 to the nearest ten.",
+    "standardId": "GA.MA.6.NR.1.2"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with length 5 cm, width 3 cm, and height 4 cm?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 6 inches.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism measuring 8 m by 5 m by 3 m?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 7 feet.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with dimensions 10 cm by 6 cm by 4 cm?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 9 meters.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism that is 12 inches by 7 inches by 5 inches?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 8 cm.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism measuring 15 feet by 9 feet by 6 feet?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 10 inches.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with length 14 m, width 8 m, and height 7 m?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 11 cm.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with dimensions 18 inches by 10 inches by 8 inches?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 12 feet.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism measuring 20 cm by 12 cm by 9 cm?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 13 meters.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism that is 16 feet by 11 feet by 7 feet?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 14 inches.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with length 22 m, width 13 m, and height 10 m?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 15 cm.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with dimensions 25 inches by 15 inches by 12 inches?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 16 feet.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism measuring 24 cm by 14 cm by 11 cm?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 17 meters.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism that is 28 feet by 16 feet by 13 feet?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 18 inches.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with length 30 m, width 18 m, and height 15 m?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Calculate the surface area of a cube with edge length 19 cm.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the surface area of a rectangular prism with dimensions 32 inches by 20 inches by 16 inches?",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "Find the surface area of a cube with edge length 20 feet.",
+    "standardId": "GA.MA.6.GSR.5"
+  },
+  {
+    "question": "What is the value of the expression 4 + 5 × 2 - 3?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 18 ÷ 3 + 6 × 2.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 12 - 8 ÷ 4 + 5?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 7 × 3 - 9 ÷ 3.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 20 ÷ 4 + 3 × 5?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 15 - 6 × 2 + 8.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 24 ÷ 6 + 4 × 3?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 9 + 12 ÷ 3 - 5.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 16 - 10 ÷ 5 + 7?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 8 × 2 - 14 ÷ 7.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 30 ÷ 5 + 2 × 4?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 11 + 9 × 2 - 6.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 28 ÷ 7 + 5 × 3?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 13 - 8 ÷ 4 + 9.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 6 × 4 - 18 ÷ 6?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 25 ÷ 5 + 7 × 2.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 14 + 10 ÷ 2 - 8?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 9 × 3 - 21 ÷ 7.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 36 ÷ 6 + 4 × 5?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 17 - 12 ÷ 3 + 6.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 7 × 5 - 20 ÷ 4?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 32 ÷ 8 + 6 × 3.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 19 + 15 ÷ 5 - 7?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 10 × 2 - 16 ÷ 8.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 40 ÷ 8 + 3 × 6?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 21 - 14 ÷ 2 + 5.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 8 × 6 - 24 ÷ 3?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 45 ÷ 9 + 7 × 2.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "What is the value of 23 + 18 ÷ 6 - 9?",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 11 × 3 - 27 ÷ 9.",
+    "standardId": "GA.MA.6.PAR.6.3"
+  },
+  {
+    "question": "Evaluate 3x + 5 when x = 4.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 2y - 7 when y = 10?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 5a + 8 when a = 6.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 4b - 3 when b = 9?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 6c + 2 when c = 7.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 3d - 9 when d = 12?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 7e + 4 when e = 5.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 5f - 6 when f = 8?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 8g + 1 when g = 3.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 6h - 11 when h = 11?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 9j + 7 when j = 4.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 7k - 5 when k = 10?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 10m + 3 when m = 6.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 8n - 12 when n = 9?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 11p + 6 when p = 5.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 9q - 8 when q = 7?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 12r + 2 when r = 8.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 10s - 15 when s = 12?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 13t + 5 when t = 4.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 11u - 7 when u = 9?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 14v + 9 when v = 3.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 12w - 10 when w = 11?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 15x + 4 when x = 6.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 13y - 9 when y = 8?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 16z + 7 when z = 5.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 14a - 13 when a = 10?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 17b + 3 when b = 7.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 15c - 11 when c = 9?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "Evaluate 18d + 6 when d = 4.",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is the value of 16e - 14 when e = 12?",
+    "standardId": "GA.MA.6.PAR.6.5"
+  },
+  {
+    "question": "What is 456 + 789?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 1,234 + 567.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 3,456 and 2,789?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 5,678 + 3,421.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 2,345 + 6,789?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 4,567 + 3,892.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 7,890 and 1,234?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 6,543 + 2,876.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 8,765 + 1,543?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 3,298 + 5,467.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 9,876 and 2,345?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 7,234 + 4,598.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 5,432 + 6,789?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 8,901 + 3,456.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 6,789 and 5,432?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 9,234 + 2,876.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 4,567 + 7,890?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 7,654 + 4,321.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 8,432 and 3,789?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 5,678 + 6,543.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 9,101 + 2,345?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 6,432 + 5,789.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 7,890 and 4,567?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 8,234 + 3,876.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 4,321 + 7,654?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 9,567 + 2,789.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is the sum of 5,432 and 6,891?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Find 7,123 + 4,987.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 8,654 + 3,421?",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "Calculate 6,789 + 5,234.",
+    "standardId": "GA.MA.6.NR.2"
+  },
+  {
+    "question": "What is 5/6 - 1/3?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 7/8 - 1/4.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 9/10 and 2/5?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 11/12 - 1/6.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 13/15 - 2/5?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 7/9 - 1/3.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 5/7 and 1/14?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 8/11 - 2/22.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 9/14 - 1/7?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 11/16 - 1/8.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 13/18 and 2/9?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 7/10 - 1/5.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 15/22 - 3/11?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 9/20 - 1/4.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 11/15 and 1/5?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 13/21 - 2/7.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 17/24 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 10/13 - 2/26.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 14/25 and 1/5?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 19/27 - 2/9.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 11/18 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 15/28 - 1/7.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 17/30 and 1/5?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 13/24 - 1/8.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 19/32 - 3/16?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 14/21 - 1/3.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is the difference between 21/35 and 2/7?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Find 16/27 - 1/9.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "What is 23/36 - 1/6?",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Calculate 17/33 - 2/11.",
+    "standardId": "GA.MA.6.NR.4.2"
+  },
+  {
+    "question": "Convert 3/4 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 2/5?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 7/8 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 3/10?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 5/6 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 4/5?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 1/8 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 7/10?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 2/3 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 9/10?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 3/5 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 5/8?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 1/4 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 7/20?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 11/20 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 3/25?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 4/9 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 13/20?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 7/12 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 9/25?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 5/9 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 17/20?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 8/15 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 11/25?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 7/9 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 19/20?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 5/12 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal represents 13/25?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Convert 2/9 to a decimal.",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "What decimal is equivalent to 21/25?",
+    "standardId": "GA.MA.6.NR.4.5"
+  },
+  {
+    "question": "Simplify the fraction 8/12.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 15/20 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 18/24.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 24/36 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 16/20.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 30/45 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 21/28.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 35/42 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 27/36.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 40/50 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 32/48.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 45/60 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 36/54.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 48/64 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 42/56.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 54/72 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 50/75.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 56/84 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 60/90.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 63/81 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 64/96.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 70/100 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 72/108.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 75/100 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 80/120.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 84/126 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 90/135.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 96/144 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Simplify the fraction 100/150.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Reduce 108/162 to simplest form.",
+    "standardId": "GA.MA.6.NR.3.1"
+  },
+  {
+    "question": "Check if x = 5 is a solution to the equation 3x + 4 = 19.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is y = 8 a solution to the equation 2y - 5 = 11?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if a = 6 is a solution to the equation 4a + 3 = 27.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is b = 9 a solution to the equation 5b - 7 = 38?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if c = 4 is a solution to the equation 6c + 2 = 26.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is d = 7 is a solution to the equation 3d - 9 = 12?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if e = 10 is a solution to the equation 2e + 8 = 28.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is f = 12 a solution to the equation 4f - 15 = 33?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if g = 3 is a solution to the equation 7g + 5 = 26.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is h = 11 a solution to the equation 6h - 13 = 53?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if j = 8 is a solution to the equation 5j + 6 = 46.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is k = 9 a solution to the equation 3k - 11 = 16?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if m = 14 is a solution to the equation 2m + 7 = 35.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is n = 6 a solution to the equation 8n - 9 = 39?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if p = 5 is a solution to the equation 9p + 4 = 49.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is q = 13 a solution to the equation 4q - 17 = 35?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if r = 7 is a solution to the equation 6r + 11 = 53.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is s = 10 a solution to the equation 5s - 12 = 38?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if t = 9 is a solution to the equation 7t + 3 = 66.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is u = 15 a solution to the equation 3u - 14 = 31?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if v = 4 is a solution to the equation 8v + 9 = 41.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is w = 12 a solution to the equation 6w - 19 = 53?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if x = 11 is a solution to the equation 4x + 13 = 57.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is y = 8 a solution to the equation 7y - 16 = 40?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if z = 6 is a solution to the equation 9z + 5 = 59.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is a = 14 a solution to the equation 5a - 21 = 49?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if b = 10 is a solution to the equation 3b + 18 = 48.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is c = 7 a solution to the equation 8c - 15 = 41?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Check if d = 13 is a solution to the equation 6d + 7 = 85.",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "Is e = 9 a solution to the equation 4e - 13 = 23?",
+    "standardId": "GA.MA.6.PAR.7.3"
+  },
+  {
+    "question": "What is 3 ÷ 1/2?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 4 ÷ 1/3.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 5 divided by 1/4?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 6 ÷ 2/3.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 7 ÷ 1/5?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 8 ÷ 2/5.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 9 divided by 3/4?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 10 ÷ 1/6.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 12 ÷ 2/7?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 15 ÷ 3/5.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 14 divided by 2/3?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 16 ÷ 4/5.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 18 ÷ 3/8?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 20 ÷ 2/9?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 21 divided by 3/7?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 24 ÷ 4/9.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 25 ÷ 5/6?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 27 ÷ 3/10.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 28 divided by 4/7?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 30 ÷ 5/8.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 32 ÷ 4/11?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 35 ÷ 5/9.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 36 divided by 6/7?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 40 ÷ 5/12.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 42 ÷ 6/11?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 45 ÷ 5/13.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is the quotient of 48 divided by 6/13?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Find 50 ÷ 5/14.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 54 ÷ 6/15?",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "Calculate 56 ÷ 7/12.",
+    "standardId": "GA.MA.6.NR.4.6"
+  },
+  {
+    "question": "What is 3/4 × 1/2?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 2/5 × 3/4.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 5/6 and 2/3?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 4/7 × 5/8.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 7/9 × 3/5?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 5/8 × 4/9.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 6/7 and 5/6?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 8/9 × 2/5.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 7/10 × 3/4?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 9/11 × 4/7.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 5/12 and 3/5?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 11/13 × 2/3.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 8/15 × 5/6?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 7/12 × 4/9.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 9/14 and 3/4?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 10/17 × 5/8.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 11/16 × 4/7?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 13/18 × 3/5.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 12/19 and 5/6?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 14/21 × 2/3.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 15/22 × 4/9?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 16/25 × 3/8.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 17/24 and 5/7?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 18/27 × 2/5.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 19/28 × 4/11?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 20/33 × 3/4.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is the product of 21/35 and 5/9?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Find 22/39 × 3/7.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 23/40 × 4/13?",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "Calculate 24/45 × 5/8.",
+    "standardId": "GA.MA.6.NR.3.4"
+  },
+  {
+    "question": "What is 1/2 + 1/3?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 2/5 + 1/4.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 3/8 and 1/6?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 4/9 + 1/3.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 5/12 + 1/4?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 2/7 + 3/14.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 5/6 and 1/3?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 7/10 + 1/5.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 3/11 + 2/22?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 8/15 + 1/5.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 4/13 and 1/26?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 9/16 + 1/8.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 7/18 + 1/6?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 5/14 + 1/7.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 11/20 and 1/4?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 6/17 + 2/34.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 13/24 + 1/6?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 8/21 + 2/7.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 9/22 and 1/11?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 14/25 + 1/5.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 11/28 + 1/7?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 15/32 + 1/8.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 12/35 and 2/7?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 17/36 + 1/9.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 13/30 + 1/6?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 16/39 + 1/13.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is the sum of 19/40 and 1/8?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Find 14/33 + 2/11.",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "What is 21/44 + 1/11?",
+    "standardId": "GA.MA.6.NR.3"
+  },
+  {
+    "question": "Calculate 17/42 + 1/6.",
+    "standardId": "GA.MA.6.NR.3"
   }
 ]
